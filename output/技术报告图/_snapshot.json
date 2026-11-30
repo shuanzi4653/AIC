@@ -1,0 +1,71 @@
+{
+  "capturedAtUtc": "2026-11-24 13:12",
+  "traffic": {
+    "airborne": 106,
+    "blocked": 0,
+    "borderDetourCorridors": 0,
+    "corridors": 492,
+    "delayed": 0,
+    "detourShiftKm": 16.2,
+    "hold": 11,
+    "lowVisCities": 5,
+    "radarHitCorridors": 1
+  },
+  "radarTs": null,
+  "summary": {
+    "cities": 319,
+    "corridors": 492,
+    "airports": 56,
+    "provinces": 30,
+    "lowVisCities": 5
+  },
+  "summaryKeys": [
+    "airports",
+    "borderExcludeKm",
+    "borderExcludedCities",
+    "byKind",
+    "cities",
+    "corridors",
+    "externals",
+    "feedCities",
+    "lowVisCities",
+    "operational",
+    "pending",
+    "provinces",
+    "stations",
+    "stationsMetar"
+  ],
+  "radar": {
+    "slot": null,
+    "regions": 0,
+    "virtual": false,
+    "thresholdsDbz": {
+      "convective": 35.0,
+      "echo": 15.0,
+      "severe": 60.0,
+      "strong": 45.0
+    }
+  },
+  "zones": {
+    "corridors": 492,
+    "crossingCorridors": 113,
+    "enterable": 113,
+    "forbidden": 0
+  },
+  "national": {
+    "available": true,
+    "modelVersion": "v3.20261110",
+    "kind": "logistic",
+    "target": "能见度 3000 m 以下（前瞻 1 小时）",
+    "trainedAt": "2026-11-10T15:14:29Z",
+    "features": 28,
+    "test": {
+      "auc": 0.9488,
+      "brier": 0.12014,
+      "ts": 0.2559,
+      "samples": 45490,
+      "baseRate": 0.06579
+    },
+    "note": "全国四级（全国→大区→省→市）的判据概率由这个模型给出。"
+  }
+}

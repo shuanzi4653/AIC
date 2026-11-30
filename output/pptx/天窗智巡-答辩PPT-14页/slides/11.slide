@@ -1,0 +1,58 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>代价是 0.1% 的时长</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 效果</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>处置代价</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>判得严不等于代价高：先用时间换，再改航路，最后才停飞。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 172, width: 400 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>延误合计占计划总时长</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 192, width: 400 }}>
+    <Text style={{ fontSize: 60, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>0.1%</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 268, width: 400 }}>
+    <Text style={{ fontSize: 15, color: '#4A5568', lineHeight: 1.7 }}>320 分钟，摊在 7760 个班次上；取消 0 班。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 500, top: 172, width: 340 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>改航</Text>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>2848 班</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 810, top: 172, width: 340 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>延误</Text>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>8 班 · 320 分钟</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 500, top: 240, width: 650 }}>
+    <Text style={{ fontSize: 15, color: '#4A5568', lineHeight: 1.6 }}>处置按固定顺序试：先进时间窗，挪得开只延误几分钟；挪不开再改航路；两者都不行才停飞。改成「遇险即取消」，同样的判定代价会升到 30% 以上。</Text>
+  </Box>
+
+  <img src='assets/s_cost.jpg' style={{ position: 'absolute', left: 60, top: 336, width: 700, height: 228, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 570, width: 700 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>推演第 5 段：直飞风险 0.63 判不可用，绕飞外偏 1 km 后降到 0.45 被推荐，延期 60 分钟代价 0.60</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 790, top: 336, width: 430 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>为什么代价能压这么低</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.7, marginTop: 8 }}>因为先动时间、后动航路。时间窗的余量是免费的，绕飞的距离是要付钱的，停飞付的是运力。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 790, top: 494, width: 430, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 790, top: 512, width: 430 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8', lineHeight: 1.7 }}>判得严不代表代价高；顺序选错才代表代价高。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 620, width: 1160, height: 52, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>三个方案摆在一起算总代价：绕飞 1 公里比等一小时更便宜，所以推荐的是绕飞。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 686, width: 800 }}>
+    <Text style={{ fontSize: 12, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 686, width: 100 }}>
+    <Text style={{ fontSize: 12, color: '#8B97A8' }}>11 / 14</Text>
+  </Box>
+</Slide>

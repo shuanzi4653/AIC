@@ -1,0 +1,80 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>算不准的地方，就不给结论</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 做法</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>不确定度</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>站距越远，插出来的数越不可信。系统把这份不可信算出来，并且在超过上限时主动降级。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 190, width: 660, height: 275 }}>
+    <svg width={660} height={275} viewBox='0 0 660 275'>
+      <line x1='60' y1='250' x2='620' y2='250' stroke='#B7C2D0' strokeWidth='1' />
+      <line x1='60' y1='40' x2='60' y2='250' stroke='#B7C2D0' strokeWidth='1' />
+
+      <line x1='60' y1='90' x2='620' y2='90' stroke='#D9534F' strokeWidth='1.4' strokeDasharray='6 5' />
+
+      <polyline points='80,236 140,224 200,206 260,180 320,150 380,120 440,96 500,90 560,90 610,90'
+        fill='none' stroke='#1E4FA8' strokeWidth='2.6' strokeLinejoin='round' />
+      <path d='M80 236 L140 224 L200 206 L260 180 L320 150 L380 120 L440 96 L500 90 L560 90 L610 90 L610 250 L80 250 Z'
+        fill='#3D7BD9' opacity='0.08' />
+      <g fill='#1E4FA8'>
+        <circle cx='80' cy='236' r='4' /><circle cx='140' cy='224' r='4' /><circle cx='200' cy='206' r='4' />
+        <circle cx='260' cy='180' r='4' /><circle cx='320' cy='150' r='4' /><circle cx='380' cy='120' r='4' />
+        <circle cx='440' cy='96' r='4' /><circle cx='500' cy='90' r='5.5' /><circle cx='560' cy='90' r='4.5' />
+      </g>
+      <g stroke='#8B97A8' strokeWidth='1'>
+        <line x1='500' y1='250' x2='500' y2='256' /><line x1='320' y1='250' x2='320' y2='256' /><line x1='80' y1='250' x2='80' y2='256' />
+      </g>
+    </svg>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 500, top: 262, width: 200 }}>
+    <Text style={{ fontSize: 13, color: '#D9534F' }}>标准差上限 0.15</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 66, top: 448, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#4A5568' }}>10 km</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 306, top: 448, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#4A5568' }}>150 km</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 486, top: 448, width: 140 }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#D9534F' }}>≥250 km</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 478, width: 660 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>横轴为到最近观测站的距离，纵轴为插值标准差；超过上限后不再增大，但这类点一律不给出可飞结论。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 190, width: 460 }}>
+    <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8' }}>1685</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 250, width: 460 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8' }}>个采样点的标准差触到上限</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 296, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 310, width: 460 }}>
+    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230' }}>11 条走廊改为建议人工复核</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 350, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.65 }}>站距超过 250 km 的走廊，系统只报「数据不足」，不报「可以飞」。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 442, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 456, width: 460 }}>
+    <Text style={{ fontSize: 16, color: '#8B97A8', lineHeight: 1.7 }}>降级不是失败。把「不知道」说成「大概没事」，才是。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 540, width: 1160, height: 62, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>这一条在界面上看得见：走廊剖面上标出站距与标准差，判据栏写「建议人工复核」。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>11 / 24</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,58 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 6, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', left: 800, top: 150, width: 420, height: 400 }}>
+    <svg width={420} height={400} viewBox='0 0 420 400'>
+      <g stroke='#C9DAF3' strokeWidth='1.2' fill='none'>
+        <path d='M30 70 L160 40' /><path d='M160 40 L270 96' /><path d='M270 96 L390 56' />
+        <path d='M30 70 L86 186' /><path d='M86 186 L214 166' /><path d='M214 166 L338 196' />
+        <path d='M270 96 L214 166' /><path d='M86 186 L150 286' /><path d='M150 286 L282 296' />
+        <path d='M214 166 L282 296' /><path d='M338 196 L390 306' /><path d='M150 286 L96 372' />
+        <path d='M96 372 L226 364' /><path d='M226 364 L352 378' /><path d='M390 306 L352 378' />
+      </g>
+      <g fill='#3D7BD9' opacity='0.5'>
+        <circle cx='30' cy='70' r='3' /><circle cx='160' cy='40' r='3' /><circle cx='270' cy='96' r='3' />
+        <circle cx='390' cy='56' r='3' /><circle cx='86' cy='186' r='3' /><circle cx='214' cy='166' r='3' />
+        <circle cx='338' cy='196' r='3' /><circle cx='150' cy='286' r='3' /><circle cx='282' cy='296' r='3' />
+        <circle cx='390' cy='306' r='3' /><circle cx='96' cy='372' r='3' /><circle cx='226' cy='364' r='3' />
+        <circle cx='352' cy='378' r='3' />
+      </g>
+      <g fill='#1E4FA8' opacity='0.2'>
+        <circle cx='214' cy='166' r='8' /><circle cx='150' cy='286' r='8' /><circle cx='282' cy='296' r='8' />
+      </g>
+      <g stroke='#D9534F' strokeWidth='1.4' strokeDasharray='4 4' fill='none' opacity='0.75'>
+        <path d='M214 166 L150 286' /><path d='M214 166 L282 296' />
+      </g>
+    </svg>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 150, width: 740 }}>
+    <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.4, fontWeight: 'bold' }}>
+      2026 年第八届全球校园人工智能算法精英大赛 · 算法主题赛（智慧气象）
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 214, width: 740 }}>
+    <Text style={{ fontSize: 62, fontWeight: 'bold', color: '#1A2230', letterSpacing: 2 }}>天窗智巡</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 306, width: 740 }}>
+    <Text style={{ fontSize: 27, color: '#1E4FA8', letterSpacing: 1 }}>低空交通协同运行管理系统</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 372, width: 700, height: 2, background: '#D6DCE5' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 398, width: 700 }}>
+    <Text style={{ fontSize: 21, color: '#4A5568', lineHeight: 1.7 }}>
+      把气象观测，换算成「这一班现在能不能飞」。
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 560, width: 760 }}>
+    <Text style={{ fontSize: 17, color: '#8B97A8', letterSpacing: 0.5 }}>
+      知之队　·　AIC-2026-41989115　·　2026.11
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 0, top: 714, width: 1280, height: 6, background: '#1E4FA8', opacity: 0.15 }} />
+</Slide>

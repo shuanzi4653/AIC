@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;background:#fff;}
+  svg{display:block;}
+  text{font-family:"Microsoft YaHei","微软雅黑",sans-serif;}
+</style></head><body>
+<svg width="1276" height="450" viewBox="0 0 1276 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="covL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1B3E8F" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#1B3E8F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="covR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#1B3E8F" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#1B3E8F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1274" height="448" rx="10" fill="#F7F9FD" stroke="#D5DCEB"/>
+
+  <text x="28" y="48" font-size="33" font-weight="700" fill="#0E2A5A">沿航路每 5 km 一个判定点，共 61 点</text>
+  <text x="1248" y="48" font-size="23" fill="#83899E" text-anchor="end">剖面非等比</text>
+
+  <rect x="132" y="196" width="1012" height="112" fill="#B03A2E" fill-opacity=".05" stroke="#B03A2E" stroke-opacity=".28" stroke-dasharray="8 6"/>
+  <text x="638" y="180" font-size="30" fill="#B03A2E" text-anchor="middle">中段 200 km 由两端插值，误差进降级判断</text>
+
+  <line x1="70" y1="252" x2="132" y2="252" stroke="#1B3E8F" stroke-width="4"/>
+  <line x1="132" y1="252" x2="1144" y2="252" stroke="#1B3E8F" stroke-width="2.6" stroke-dasharray="10 8"/>
+  <line x1="1144" y1="252" x2="1206" y2="252" stroke="#1B3E8F" stroke-width="4"/>
+
+  <g id="ticks" stroke="#1B3E8F"></g>
+
+  <path d="M70 214 A38 38 0 0 1 70 290 Z" fill="url(#covL)" stroke="#1B3E8F" stroke-opacity=".5"/>
+  <path d="M1206 290 A38 38 0 0 1 1206 214 Z" fill="url(#covR)" stroke="#1B3E8F" stroke-opacity=".5"/>
+
+  <rect x="57" y="239" width="26" height="26" rx="4" fill="#0E2A5A"/>
+  <rect x="1193" y="239" width="26" height="26" rx="4" fill="#0E2A5A"/>
+
+  <text x="70" y="330" font-size="26" fill="#1B3E8F" text-anchor="middle">10 km</text>
+  <text x="1206" y="330" font-size="26" fill="#1B3E8F" text-anchor="middle">10 km</text>
+  <text x="70" y="360" font-size="24" fill="#83899E" text-anchor="middle">本场实测</text>
+  <text x="1206" y="360" font-size="24" fill="#83899E" text-anchor="middle">本场实测</text>
+
+  <line x1="26" y1="386" x2="1250" y2="386" stroke="#D5DCEB"/>
+  <text x="28" y="426" font-size="25" fill="#83899E">站距超过 250 km 的 11 条走廊不判放行，只给人工复核；缺测时段标「不参与统计」。</text>
+
+  <script>
+    const g = document.getElementById('ticks');
+    const x0 = 70, x1 = 1206, y = 252, n = 61;
+    for (let i = 0; i < n; i++) {
+      const x = x0 + (x1 - x0) * i / (n - 1);
+      const big = i % 10 === 0;
+      const h = big ? 18 : 10;
+      const el = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      el.setAttribute('x1', x); el.setAttribute('x2', x);
+      el.setAttribute('y1', y + 9); el.setAttribute('y2', y + 9 + h);
+      el.setAttribute('stroke-width', big ? 2.4 : 1.4);
+      el.setAttribute('stroke-opacity', big ? .9 : .5);
+      g.appendChild(el);
+    }
+  </script>
+</svg>
+</body></html>

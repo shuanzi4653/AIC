@@ -1,0 +1,95 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>走廊中段约 200 km 没有观测</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>01 · 问题与需求</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 150 }}>问题的空间形态</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>低空走廊穿越 100–300 km 的稀疏观测带，机场站报的是起降端，行政区网格报的是区域，两者都不描述这段航路。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 174, width: 640, height: 396 }}>
+    <Box style={{ position: 'absolute', left: 8, top: 8, width: 420, height: 24 }}>
+      <Text style={{ fontSize: 14, color: '#8B97A8' }}>一条 300 km 低空走廊的观测分布</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 62, top: 118, width: 56, height: 56, borderRadius: 28, border: '1px dashed #3D7BD9' }} />
+    <Box style={{ position: 'absolute', left: 518, top: 118, width: 56, height: 56, borderRadius: 28, border: '1px dashed #3D7BD9' }} />
+
+    <Box style={{ position: 'absolute', left: 70, top: 145, width: 500, height: 2, background: '#9FB3C4' }} />
+
+    <Box style={{ position: 'absolute', left: 196, top: 92, width: 250, height: 108, background: '#E8EFF8', border: '1px dashed #C9DAF3' }} />
+
+    <Box style={{ position: 'absolute', left: 82, top: 138, width: 16, height: 16, borderRadius: 8, background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', left: 538, top: 138, width: 16, height: 16, borderRadius: 8, background: '#1E4FA8' }} />
+
+    {[214, 244, 274, 304, 334, 364, 394, 424].map((x, i) => (
+      <Box key={i} style={{ position: 'absolute', left: x, top: 144, width: 4, height: 4, borderRadius: 2, background: '#3D7BD9' }} />
+    ))}
+
+    <Box style={{ position: 'absolute', left: 200, top: 104, width: 244, height: 24 }}>
+      <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 0.5 }}>观测盲带　100–300 km</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 200, top: 164, width: 244, height: 24 }}>
+      <Text style={{ fontSize: 13, color: '#4A5568' }}>沿走廊逐 5 km 采样，无实测</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 40, top: 182, width: 100, height: 24 }}>
+      <Text style={{ fontSize: 14, color: '#1A2230', fontWeight: 'bold' }}>A 站</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 496, top: 182, width: 100, height: 24 }}>
+      <Text style={{ fontSize: 14, color: '#1A2230', fontWeight: 'bold' }}>B 站</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 40, top: 204, width: 120, height: 20 }}>
+      <Text style={{ fontSize: 12, color: '#8B97A8' }}>覆盖半径 ≈10 km</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 476, top: 204, width: 120, height: 20 }}>
+      <Text style={{ fontSize: 12, color: '#8B97A8' }}>覆盖半径 ≈10 km</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 196, top: 234, width: 250, height: 1, background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', left: 196, top: 234, width: 1, height: 10, background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', left: 445, top: 234, width: 1, height: 10, background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', left: 196, top: 254, width: 250, height: 20 }}>
+      <Text style={{ fontSize: 12, color: '#8B97A8', textAlign: 'center' }}>约 200 km 无观测</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 8, top: 300, width: 620, height: 84, background: '#F7F9FC', border: '1px solid #E5E7EB' }} />
+    <Box style={{ position: 'absolute', left: 24, top: 314, width: 590, height: 22 }}>
+      <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1A2230' }}>为什么这段最难</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 24, top: 340, width: 588, height: 40 }}>
+      <Text style={{ fontSize: 13, color: '#4A5568', lineHeight: 1.45 }}>平流雾在此形成：地面站看不见，卫星看不细，模式只给 9 km 网格值。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 736, top: 174, width: 484, height: 396, display: 'flex', flexDirection: 'column' }}>
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.6 }}>空间</Text>
+      <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>站点稀疏，中段无观测</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>全国 319 个城市气象点，平均间距远超一条 300 km 走廊的长度；两端各一站，中段只能插值。</Text>
+    </Box>
+    <Box style={{ height: 1, background: '#E5E7EB', margin: '10px 0' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.6 }}>时间</Text>
+      <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>0–6 h 没有外推依据</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>落地决策发生在起飞前 1–3 小时，而观测只说明此刻；这段时间的变化趋势必须单独建模。</Text>
+    </Box>
+    <Box style={{ height: 1, background: '#E5E7EB', margin: '10px 0' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.6 }}>责任</Text>
+      <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>要素值到放行结论之间没有判据</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>能见度 2 800 m 意味着什么，取决于阈值、走廊几何与时刻窗——这三者不能分散在三个系统里。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 602, width: 1160, height: 48, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>问题不是缺预报，而是<span style={{ fontWeight: 'bold' }}>预报落不到这一班</span>：观测、判据、几何、时刻各自成立，却拼不成一个可复核的放行结论。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>04 / 25</Text>
+  </Box>
+</Slide>

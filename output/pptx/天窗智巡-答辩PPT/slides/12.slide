@@ -1,0 +1,64 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>三重锚定：三者一致，重跑逐字节相同</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 方法与技术路线</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>可复现性</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>复现不是"再算一遍"，而是"同一个输入必须给出同一个输出"；三者任一不同，就不该得到同一份计划。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 194, width: 560, height: 340 }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 168, height: 58, border: '1px solid #C9DAF3', background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>快照编号</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 196, top: 0, width: 168, height: 58, border: '1px solid #C9DAF3', background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>算法指纹</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 392, top: 0, width: 168, height: 58, border: '1px solid #C9DAF3', background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>气象通道</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 84, top: 58, width: 1, height: 52, background: '#C9DAF3' }} />
+    <Box style={{ position: 'absolute', left: 280, top: 58, width: 1, height: 52, background: '#C9DAF3' }} />
+    <Box style={{ position: 'absolute', left: 476, top: 58, width: 1, height: 52, background: '#C9DAF3' }} />
+    <Box style={{ position: 'absolute', left: 84, top: 110, width: 393, height: 1, background: '#C9DAF3' }} />
+    <Box style={{ position: 'absolute', left: 280, top: 110, width: 1, height: 30, background: '#C9DAF3' }} />
+
+    <Box style={{ position: 'absolute', left: 120, top: 140, width: 320, height: 80, border: '2px solid #1E4FA8', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1E4FA8' }}>同一份运行计划</Text>
+      <Text style={{ fontSize: 13, color: '#8B97A8' }}>逐字节一致</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 0, top: 250, width: 560, height: 80, background: '#F7F9FC', border: '1px solid #E5E7EB', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 18px', gap: 6 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1A2230' }}>推理侧</Text>
+      <Text style={{ fontSize: 14, color: '#4A5568', lineHeight: 1.45 }}>alc-forest-v1 纯 Python 前向，运行时不依赖 sklearn 与 numpy；换机器不换结果。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 680, top: 194, width: 540, height: 340, display: 'flex', flexDirection: 'column' }}>
+    {[
+      { t: '计划重放', d: '快照号相同即重算同一分钟；输出与首次逐字节一致。' },
+      { t: '模型档位', d: '同一模型文件、同一输入向量，两侧给出同一档位。' },
+      { t: '导出内容', d: 'CSV 附口径、来源与版本，脱离系统也可复核。' },
+      { t: '日志回放', d: '时间轴可回到任一帧，判据与几何同时复原。' },
+    ].map((r, i) => (
+      <Box key={i} style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-start', paddingTop: i ? 16 : 0, paddingBottom: 16, borderBottom: i < 3 ? '1px solid #E5E7EB' : 'none' }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1E4FA8', width: 108 }}>{r.t}</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>{r.d}</Text>
+        </Box>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 578, width: 1160, height: 52, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>这一条是所有"可追溯"的前提：<span style={{ fontWeight: 'bold' }}>评审席上可以当场重算，而不是只能相信我们的截图</span>。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>12 / 25</Text>
+  </Box>
+</Slide>

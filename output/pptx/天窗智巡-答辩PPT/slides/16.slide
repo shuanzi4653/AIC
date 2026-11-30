@@ -1,0 +1,66 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>一屏之内，从全国下钻到市</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 系统实现与部署</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 92, width: 736, height: 431 }}>
+    <Image src='assets/home_nation.jpg' style={{ width: 736, height: 431, objectFit: 'cover', border: '1px solid #D6DCE5' }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 534, width: 736, height: 44 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.5 }}>线上实测：30 省 · 319 市 · 492 条航线 · 56 个机场；页脚常驻两个备案号。截图时间 2026-11-12。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 820, top: 92, width: 400, height: 48 }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.4 }}>四级切片全部在 0.5 s 内返回</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 812, top: 152, width: 408, height: 252 }}>
+    <Chart
+      style={{ width: 408, height: 252 }}
+      chartType='barChart'
+      barDirection='bar'
+      grouping='clustered'
+      title='下钻响应（ms，热缓存）'
+      titleColor='#1A2230'
+      showLegend={false}
+      showDataLabels={true}
+      axisColor='#8B97A8'
+      dataLabelColor='#1A2230'
+      colors={['#1E4FA8']}
+      background='#FFFFFF'
+      data={[
+        ['层级', '响应时间'],
+        ['全国', 486],
+        ['大区', 157],
+        ['省', 119],
+        ['市', 109],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 820, top: 418, width: 400, height: 154, display: 'flex', flexDirection: 'column', gap: 10 }}>
+    <Box style={{ display: 'flex', flexDirection: 'row', gap: 8 }}>
+      <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold', width: 64 }}>同一载荷</Text>
+      <Text style={{ fontSize: 14, color: '#4A5568', flex: 1, lineHeight: 1.45 }}>下钻不是换页面，是在同一份载荷上换切片。</Text>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', gap: 8 }}>
+      <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold', width: 64 }}>判据同源</Text>
+      <Text style={{ fontSize: 14, color: '#4A5568', flex: 1, lineHeight: 1.45 }}>四级阈值与口径一致，市层不另算一套。</Text>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', gap: 8 }}>
+      <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold', width: 64 }}>可回退</Text>
+      <Text style={{ fontSize: 14, color: '#4A5568', flex: 1, lineHeight: 1.45 }}>任一城市可一键回全国，状态不丢。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 590, width: 1160, height: 48, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>这一屏要同时说明两件事：<span style={{ fontWeight: 'bold' }}>规模是真的，规模也没有牺牲响应</span>。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>16 / 25</Text>
+  </Box>
+</Slide>

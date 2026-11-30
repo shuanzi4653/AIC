@@ -1,0 +1,68 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>模型本身并不复杂</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 做法</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>模型选型</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>28 个特征、线性形式。选它不是因为分数最高，而是因为每一项都能说清为什么。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 190, width: 620 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>输入：四组共 28 项</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 222, width: 620, height: 56, display: 'flex', flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #E5E7EB' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 260 }}>当前要素</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>能见度、温度、湿度、风等</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 286, width: 620, height: 56, display: 'flex', flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #E5E7EB' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 260 }}>近 3–6 小时的变化</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>降了多少、湿了多少</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 350, width: 620, height: 56, display: 'flex', flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #E5E7EB' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 260 }}>时刻编码</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>一天中的第几小时、季节</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 414, width: 620, height: 56, display: 'flex', flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #E5E7EB', borderBottom: '1px solid #E5E7EB' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 260 }}>站点属性与缺测标记</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>海拔、纬度、该报未报</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 496, width: 620 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8', lineHeight: 1.7 }}>缺测单独作为一项输入，而不是补零——补零会把「没报」变成「很好」。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 730, top: 190, width: 490 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>指标：全国测试集</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 730, top: 222, width: 490, height: 72, background: '#F7F9FC', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 18px' }}>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8' }}>0.9488</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>排序能力（AUC），越高越能把「会起雾」排在前面</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 730, top: 306, width: 490, height: 72, background: '#F7F9FC', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 18px' }}>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8' }}>0.1201</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>校准后的误差（Brier），越小说明概率越准</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 730, top: 390, width: 490, height: 72, background: '#F7F9FC', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 18px' }}>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8' }}>6.58%</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>基率：样本里真实发生低能见度的比例</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 730, top: 476, width: 490 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8', lineHeight: 1.7 }}>22.7 万条逐时样本，按时间切分，测试集只跑一次。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 560, width: 1160, height: 62, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>没有堆模型。正样本不足 7% 时，结构越复杂越难解释，收益还不如一次校准。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>14 / 24</Text>
+  </Box>
+</Slide>

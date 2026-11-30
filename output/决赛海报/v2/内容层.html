@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>天窗智巡 · 海报内容层 v3</title>
+<style>
+  /* 64×110 cm 白区，20 px/cm，画布 1280×2200。
+     图一律 contain（不裁），保持界面完整；留白用留痕条与数据条填，不靠拉大字号。 */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 2200px; }
+  body { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; color: #12171c; background: #fff; -webkit-font-smoothing: antialiased; }
+  :root { --ink:#12171c; --muted:#5f6f7d; --hair:#dfe4ea; --purple:#5b3fb5; --light:#f4f2fb; }
+  .sheet { width: 1280px; height: 2200px; padding: 56px 60px; display: flex; flex-direction: column; justify-content: space-between; background: #fff; }
+
+  /* 标题 */
+  .title { position: relative; padding-bottom: 22px; border-bottom: 4px solid var(--ink); }
+  .title::before { content: ""; position: absolute; left: 0; top: -14px; width: 120px; height: 6px; background: var(--purple); }
+  h1 { font-size: 108px; font-weight: 800; letter-spacing: 8px; line-height: 1; }
+  .full { font-size: 36px; font-weight: 500; letter-spacing: 2px; margin-top: 12px; color: #24323f; }
+  .sub { display: inline-block; margin-top: 16px; font-size: 27px; font-weight: 600; letter-spacing: 3px; color: var(--purple); }
+
+  /* 数据条 */
+  .bar { display: flex; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+  .bar div { flex: 1; padding: 12px 0 13px 18px; border-left: 1px solid var(--hair); }
+  .bar div:first-child { border-left: 0; padding-left: 0; }
+  .bar b { display: block; font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: -.5px; }
+  .bar span { display: block; font-size: 15px; color: var(--muted); margin-top: 6px; }
+
+  /* 板块标题 */
+  h2 { font-size: 20px; font-weight: 700; letter-spacing: 2px; display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  h2 i {
+    width: 34px; height: 34px; flex: 0 0 34px; border-radius: 3px; background: var(--purple); color: #fff;
+    font-style: normal; font-family: Consolas, monospace; font-size: 16px; display: flex; align-items: center; justify-content: center;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--hair); }
+
+  /* 行 A */
+  .rowA { display: flex; gap: 36px; }
+  .rowA .txt { flex: 0 0 400px; }
+  .rowA .pic { flex: 1; }
+  .lead { font-size: 28px; font-weight: 700; line-height: 1.5; margin-bottom: 12px; }
+  p.body { font-size: 20px; line-height: 1.85; color: #2c3a47; }
+  ul.method { list-style: none; margin-top: 6px; }
+  ul.method li { font-size: 20px; line-height: 1.8; color: #2c3a47; padding-left: 16px; position: relative; margin-bottom: 7px; }
+  ul.method li::before { content: ""; position: absolute; left: 0; top: 14px; width: 6px; height: 6px; background: var(--purple); }
+  ul.method li b { color: var(--ink); }
+
+  figure { margin: 0; }
+  img { display: block; width: 100%; border: 1px solid #c9d1da; background: #0d1a24; }
+  .cap { font-size: 16px; color: var(--muted); line-height: 1.6; margin-top: 7px; padding-left: 10px; border-left: 3px solid var(--purple); }
+  .cap b { color: var(--ink); }
+
+  /* 留痕五步条 */
+  .steps { background: var(--light); border: 1px solid #e2dcf5; }
+  .steps .hd { display: flex; align-items: baseline; gap: 12px; padding: 12px 18px 4px; }
+  .steps .hd b { font-size: 20px; letter-spacing: 2px; }
+  .steps .hd span { font-size: 15px; color: var(--muted); }
+  .steps ol { list-style: none; display: flex; padding: 6px 18px 14px; }
+  .steps li { flex: 1; padding-right: 14px; }
+  .steps li + li { border-left: 1px solid #d9d2ee; padding-left: 14px; }
+  .steps em { font-style: normal; font-family: Consolas, monospace; font-size: 14px; color: #fff; background: var(--purple); padding: 1px 7px; border-radius: 2px; }
+  .steps b { display: block; font-size: 18px; margin: 6px 0 3px; }
+  .steps p { font-size: 14.5px; color: #4a5966; line-height: 1.55; }
+
+  /* 四图 */
+  .rowB { display: flex; gap: 18px; }
+  .rowB figure { flex: 1; }
+
+  /* 行 C */
+  .rowC { display: flex; gap: 28px; align-items: flex-start; }
+  .col-spec { flex: 0 0 470px; }
+  table.spec { width: 100%; border-collapse: collapse; font-size: 19px; }
+  table.spec th, table.spec td { text-align: left; padding: 9px 0; border-bottom: 1px solid var(--hair); vertical-align: top; line-height: 1.5; }
+  table.spec th { width: 92px; font-weight: 700; white-space: nowrap; }
+  table.spec td { color: #2f3d4a; }
+  table.spec td b { color: var(--ink); }
+
+  .col-num { flex: 0 0 250px; }
+  .num { border-left: 6px solid var(--purple); padding-left: 14px; margin-bottom: 20px; }
+  .num b { display: block; font-size: 42px; font-weight: 800; line-height: 1.05; letter-spacing: -1px; }
+  .num span { display: block; font-size: 15.5px; color: var(--muted); margin-top: 5px; line-height: 1.5; }
+
+  .hw { flex: 1; display: flex; flex-direction: column; align-items: flex-end; }
+  .hw .box { width: 360px; height: 255px; border: 1px dashed #b4bfcc; background: #fbfcfe; }
+  .hw .note { font-size: 18px; line-height: 1.75; color: #2f3d4a; margin-top: 14px; width: 360px; }
+  .hw .note b { color: var(--ink); }
+
+  /* 页脚 */
+  .foot { padding-top: 14px; border-top: 4px solid var(--ink); display: flex; align-items: baseline; font-size: 16.5px; color: var(--muted); }
+  .foot .url { font-weight: 700; color: var(--ink); letter-spacing: .5px; font-size: 18px; }
+  .foot .r { margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="title">
+    <h1>天窗智巡</h1>
+    <p class="full">低空交通协同运行管理系统</p>
+    <p class="sub">低空航路气象风险研判与裁决</p>
+  </div>
+
+  <div class="bar">
+    <div><b>319</b><span>纳入城市（省 30 · 大区 6）</span></div>
+    <div><b>492</b><span>航线：省内 201 · 接驳 261 · 跨省 30</span></div>
+    <div><b>56</b><span>机场（含支线与通用航空）</span></div>
+    <div><b>28</b><span>判据输入维度 · 四档阈值</span></div>
+  </div>
+
+  <div class="rowA">
+    <div class="txt">
+      <h2><i>01</i>问题</h2>
+      <p class="lead">气象给概率，塔台要动作。</p>
+      <p class="body">中间这一步过去靠经验补；依据散在雷达图、报文与电话里，事后复算不上。</p>
+      <h2 style="margin-top:22px"><i>02</i>方法</h2>
+      <ul class="method">
+        <li><b>判</b>　规则分与模型概率并列，阈值单点定义</li>
+        <li><b>处</b>　直飞 / 改航 / 延后按同一代价比，取最省</li>
+        <li><b>记</b>　每班五步证据，逐行标来源</li>
+      </ul>
+    </div>
+    <div class="pic">
+      <figure>
+        <img src="img/a1-nation.png" alt="全国态势">
+        <p class="cap"><b>图 01　全国态势</b>　319 个城市节点、492 条航线同屏，可逐级下钻；顶栏为当前帧的航线、在飞、绕飞与停飞计数，右侧为逐市实况。</p>
+      </figure>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="hd"><b>一班的证据长什么样</b><span>五步，逐行标来源（SIM / PUBLIC / DERIVED / OFFICIAL），可逐条复核</span></div>
+    <ol>
+      <li><em>1</em><b>班次与航路</b><p>实例 ID、起降时刻、机型、航路编号</p></li>
+      <li><em>2</em><b>端点实况</b><p>两端能见度与风，来源逐条标注</p></li>
+      <li><em>3</em><b>航路回波</b><p>雷达帧号、最强回波、绕飞是否成立</p></li>
+      <li><em>4</em><b>风险与裁决</b><p>判据实际值 / 阈值 / 是否通过</p></li>
+      <li><em>5</em><b>反事实与边界</b><p>直飞与绕飞暴露时长、边界影响</p></li>
+    </ol>
+  </div>
+
+  <div class="rowB">
+    <figure>
+      <img src="img/a2-city.png" alt="下钻到市">
+      <p class="cap"><b>图 02　下钻到市</b>　本级航线、本级合计与逐市实况；下钻到哪一级，数字就按哪一级算。</p>
+    </figure>
+    <figure>
+      <img src="img/a3-weather.png" alt="气象监测">
+      <p class="cap"><b>图 03　气象监测</b>　回波、能见度与逐市实况同页，帧号与来源逐条写明，不用二次核对。</p>
+    </figure>
+    <figure>
+      <img src="img/a5-ledger.png" alt="调度台账">
+      <p class="cap"><b>图 04　调度台账</b>　逐班状态与裁决结果，随作用域切片；点进任一班可回到五步证据。</p>
+    </figure>
+  </div>
+
+  <div class="rowC">
+    <div class="col-spec">
+      <h2><i>03</i>判据与代价</h2>
+      <table class="spec">
+        <tr><th>能见度</th><td>两端取较差，&lt; 1500 m 不放行</td></tr>
+        <tr><th>回波</th><td>≥ 35 关注；≥ 45 且无小绕即封禁</td></tr>
+        <tr><th>模型</th><td>28 维；<b>p ≥ 0.60 停飞 / ≥ 0.35 提示</b></td></tr>
+        <tr><th>规则分</th><td>≥ 0.75 停飞 / ≥ 0.35 降档</td></tr>
+        <tr><th>代价</th><td><b>风险×1.0 ＋ 延误÷60×0.6 ＋ 航程×0.02</b></td></tr>
+      </table>
+    </div>
+
+    <div class="col-num">
+      <h2><i>04</i>指标</h2>
+      <div class="num"><b>0.9488</b><span>低能见模型<br>测试集 AUC</span></div>
+      <div class="num"><b>22.7 万</b><span>训练样本<br>按时间 8:2 切分</span></div>
+      <div class="num"><b>5</b><span>每班留证步数</span></div>
+    </div>
+
+    <div class="hw">
+      <h2><i>05</i>端侧节点</h2>
+      <div class="box"></div>
+      <p class="note"><b>同一套判据烧进 ESP32-S3</b>：拔线仍在算；板上只给概率与依据，改判权在人。</p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="url">https://tianchuang.shuanzi.site</span>
+    <span class="r">交通为模拟派生（SIM），不对应真实航班；气象取公开源，不含涉密观测。</span>
+  </div>
+</div>
+</body>
+</html>

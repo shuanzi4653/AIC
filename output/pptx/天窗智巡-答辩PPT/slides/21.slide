@@ -1,0 +1,64 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>全国层：约四分之一的在飞班次由模型单独拦下</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>04 · 验证与成效</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 92, width: 1160, height: 50, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>结果二</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>全国层说覆盖与稳定性，三站实验说深度与代价——两者不同量级，<span style={{ fontWeight: 'bold' }}>不可相加、不可混读</span>。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 168, width: 600, height: 250 }}>
+    <Table
+      style={{ width: '100%', height: '100%' }}
+      defaultTextStyle={{ fontSize: 17, color: '#1A2230', textAlign: 'left' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+      cells={[
+        [
+          { text: '2026-11-12 22:40 全国', textStyle: { fontSize: 15, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '有模型', textStyle: { fontSize: 17, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '摘掉模型', textStyle: { fontSize: 17, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+        ],
+        ['停飞', { text: '35', textStyle: { fontSize: 17, bold: true, color: '#1E4FA8' } }, '0'],
+        ['放行', '89', { text: '124', textStyle: { fontSize: 17, bold: true, color: '#1E4FA8' } }],
+        ['在飞合计', '124', '124'],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 434, width: 600, height: 106, background: '#F7F9FC', border: '1px solid #E5E7EB', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+      <Text style={{ fontSize: 13, color: '#8B97A8' }}>净空穿越</Text>
+      <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-end', gap: 6 }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>113</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8', marginBottom: 3 }}>/ 492 条走廊</Text>
+      </Box>
+    </Box>
+    <Box style={{ width: 1, height: 54, background: '#D6DCE5', margin: '0 24px' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+      <Text style={{ fontSize: 13, color: '#8B97A8' }}>限制区覆盖</Text>
+      <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-end', gap: 6 }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>35,283</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8', marginBottom: 3 }}>km²（287 个机场）</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 700, top: 168, width: 460, height: 372 }}>
+    <Image src='assets/ledger.jpg' style={{ width: 460, height: 269, objectFit: 'cover', border: '1px solid #D6DCE5' }} />
+    <Box style={{ marginTop: 10, display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.5 }}>调度台账：每班给出申请 / 计划 / 实际时刻与处置档，停飞项标注触发通路。</Text>
+      <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.5 }}>上表为 2026-11-12 22:40 一帧实测，数值随气象帧变化；比例稳定在 24%–28%。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 566, width: 1160, height: 52, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>全国层证明<span style={{ fontWeight: 'bold' }}>这套判据在 319 城、492 条航线上都跑得动且稳定</span>；深度与代价的账，回到三站实验里算。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>21 / 25</Text>
+  </Box>
+</Slide>

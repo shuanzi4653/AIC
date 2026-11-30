@@ -1,0 +1,72 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>三处边界，主动说在前面</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>04 · 边界</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>已知边界</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>三条都不是「以后会更好」，而是现在就已经写进系统的处置。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 186, width: 1160, height: 40, display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 16px', background: '#F7F9FC' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', width: 60 }}>序号</Text>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', width: 296 }}>现象</Text>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', width: 356 }}>影响</Text>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>系统的处置</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 226, width: 1160, height: 1, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 246, width: 60 }}>
+    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#3D7BD9' }}>01</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 124, top: 258, width: 296 }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.6 }}>站距超过 250 km 时，插值标准差触到 0.15 的上限</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 444, top: 258, width: 344 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>这 11 条走廊的概率，精度不足以支撑放行判断</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 800, top: 258, width: 420 }}>
+    <Text style={{ fontSize: 17, color: '#1E4FA8', lineHeight: 1.6 }}>降级为「建议人工复核」，界面不给出可飞结论</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 352, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 370, width: 60 }}>
+    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#3D7BD9' }}>02</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 124, top: 382, width: 296 }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.6 }}>能见度低于 1000 m 的样本只有 202 条，占 0.77%</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 444, top: 382, width: 344 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>这一档的评分 0.2568，低于「一直说不发生」的 0.2683</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 800, top: 382, width: 420 }}>
+    <Text style={{ fontSize: 17, color: '#1E4FA8', lineHeight: 1.6 }}>阈值只加严不放松；模型只能收紧结论，不能翻案</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 476, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 494, width: 60 }}>
+    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#3D7BD9' }}>03</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 124, top: 506, width: 296 }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.6 }}>模型的输入与标签都来自同一套模式能见度</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 444, top: 506, width: 344 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>0.9488 衡量的是「模式场好不好预测」，不是实测命中率</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 800, top: 506, width: 420 }}>
+    <Text style={{ fontSize: 17, color: '#1E4FA8', lineHeight: 1.6 }}>写进模型文件的来源字段，交付材料里原样列出</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 600, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 618, width: 1160 }}>
+    <Text style={{ fontSize: 16, color: '#8B97A8' }}>三条合起来是一句话：能算的算，算不了的说算不了。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>22 / 24</Text>
+  </Box>
+</Slide>

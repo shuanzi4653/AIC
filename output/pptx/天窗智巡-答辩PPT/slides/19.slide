@@ -1,0 +1,67 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>三组对照：判据必要、模型增益、代价边界</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>04 · 验证与成效</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>实验设计</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>同一帧、同一网络、同一目标函数，每换一组只关掉一样东西——差异才归因得清楚。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 176, width: 1160, height: 290 }}>
+    <Table
+      style={{ width: '100%', height: '100%' }}
+      defaultTextStyle={{ fontSize: 17, color: '#1A2230', textAlign: 'left' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+      cells={[
+        [
+          { text: '组别', textStyle: { fontSize: 17, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '关掉什么', textStyle: { fontSize: 17, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '保留什么', textStyle: { fontSize: 17, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '观测什么', textStyle: { fontSize: 17, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+        ],
+        ['A · 基线', '判据与模型', '全放行，不做处置', '不可飞暴露架次'],
+        ['B · 规则', '模型概率', '硬阈值判据 + 绕飞几何', '暴露架次与改判构成'],
+        [
+          { text: 'C · 规则 + 模型', textStyle: { fontSize: 17, bold: true, color: '#1E4FA8' }, cellStyle: { border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 2, color: '#1E4FA8' }, bottom: { width: 2, color: '#1E4FA8' } } } },
+          { text: '—', textStyle: { fontSize: 17, bold: true, color: '#1E4FA8' }, cellStyle: { border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 2, color: '#1E4FA8' }, bottom: { width: 2, color: '#1E4FA8' } } } },
+          { text: '全部链路', textStyle: { fontSize: 17, bold: true, color: '#1E4FA8' }, cellStyle: { border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 2, color: '#1E4FA8' }, bottom: { width: 2, color: '#1E4FA8' } } } },
+          { text: '增量改判与处置代价', textStyle: { fontSize: 17, bold: true, color: '#1E4FA8' }, cellStyle: { border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 2, color: '#1E4FA8' }, bottom: { width: 2, color: '#1E4FA8' } } } },
+        ],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 490, width: 1160, height: 96, background: '#F7F9FC', border: '1px solid #E5E7EB', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+    <Box style={{ flex: 1, paddingRight: 18 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.4 }}>观察域</Text>
+      <Box style={{ marginTop: 6 }}>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.5 }}>2025-01-05 沈阳大雾 · 7,760 班次 · 3 个观测站</Text>
+      </Box>
+    </Box>
+    <Box style={{ width: 1, height: 56, background: '#D6DCE5' }} />
+    <Box style={{ flex: 1, paddingLeft: 20, paddingRight: 18 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.4 }}>控制</Text>
+      <Box style={{ marginTop: 6 }}>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.5 }}>同一网络、同一时刻、同一目标函数</Text>
+      </Box>
+    </Box>
+    <Box style={{ width: 1, height: 56, background: '#D6DCE5' }} />
+    <Box style={{ flex: 1, paddingLeft: 20 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.4 }}>不做的</Text>
+      <Box style={{ marginTop: 6 }}>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.5 }}>不重训模型、不换阈值、不改目标函数</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 606, width: 1160, height: 46, background: '#E8EFF8', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>三组只回答三个问题：<span style={{ fontWeight: 'bold' }}>判据有没有用、模型有没有增量、增量值不值</span>。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>19 / 25</Text>
+  </Box>
+</Slide>

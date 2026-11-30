@@ -1,0 +1,54 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>2640 架次，降到 0</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 效果</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>案例重放</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>2025-01-05 沈阳大雾，7760 个班次，同一份计划、同一份气象，只切换裁决层。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 178, width: 480 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>关掉裁决层</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 198, width: 480 }}>
+    <Text style={{ fontSize: 62, fontWeight: 'bold', color: '#D9534F', lineHeight: 1.1 }}>2640</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 274, width: 480 }}>
+    <Text style={{ fontSize: 15, color: '#4A5568' }}>架次飞入不可飞走廊</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 320, width: 480, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 336, width: 480 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>开启裁决层</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 356, width: 480 }}>
+    <Text style={{ fontSize: 62, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>0</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 432, width: 480 }}>
+    <Text style={{ fontSize: 15, color: '#4A5568' }}>架次飞入不可飞走廊</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 490, width: 480, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 506, width: 480 }}>
+    <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.7 }}>3048 班被改判：观测触发 2640、概率触发 408。前者是站点已越线，后者是模型算出雾会压过来。</Text>
+  </Box>
+
+  <img src='assets/s_compare.jpg' style={{ position: 'absolute', left: 600, top: 176, width: 620, height: 391, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', left: 600, top: 574, width: 620 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>推演第 7 段：不含模型时 55 架次暴露，含模型后为 0，差值只来自模型这一层</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 620, width: 1160, height: 52, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>这不是准确率提升，是同一帧输入下，判断从「全放行」变成「按走廊逐班判」。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 686, width: 800 }}>
+    <Text style={{ fontSize: 12, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 686, width: 100 }}>
+    <Text style={{ fontSize: 12, color: '#8B97A8' }}>9 / 14</Text>
+  </Box>
+</Slide>

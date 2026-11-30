@@ -1,0 +1,12 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 60, top: 210, width: 300 }}>
+    <Text style={{ fontSize: 180, fontWeight: 'bold', color: '#E8EFF8', letterSpacing: -4 }}>01</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 470, top: 268, width: 700 }}>
+    <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1A2230', letterSpacing: 3 }}>问题</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 470, top: 340, width: 700, height: 2, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', left: 470, top: 364, width: 660 }}>
+    <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.8 }}>一条航路上，天气从哪一步开始不可信。</Text>
+  </Box>
+</Slide>

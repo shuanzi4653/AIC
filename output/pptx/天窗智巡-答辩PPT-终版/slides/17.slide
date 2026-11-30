@@ -1,0 +1,72 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>代价是 0.1% 的时长</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 效果</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>处置代价</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>判得严不等于代价高：先用时间换，再改航路，最后才停飞。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 186, width: 300 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8' }}>延误合计占计划总时长</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 210, width: 300 }}>
+    <Text style={{ fontSize: 68, fontWeight: 'bold', color: '#1E4FA8' }}>0.1%</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 288, width: 300 }}>
+    <Text style={{ fontSize: 15, color: '#4A5568' }}>320 分钟，摊在 7760 个班次上</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 400, top: 186, width: 300 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8' }}>取消</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 400, top: 210, width: 300 }}>
+    <Text style={{ fontSize: 68, fontWeight: 'bold', color: '#1E4FA8' }}>0</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 400, top: 288, width: 300 }}>
+    <Text style={{ fontSize: 15, color: '#4A5568' }}>班次被取消</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 700, top: 186, width: 520, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 700, top: 200, width: 520 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>处置方式构成</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 700, top: 232, width: 520, height: 44, display: 'flex', flexDirection: 'row', alignItems: 'center' }}>
+    <Text style={{ fontSize: 16, color: '#1A2230', width: 140 }}>改航</Text>
+    <Box style={{ width: 280, height: 14, background: '#1E4FA8' }} />
+    <Text style={{ fontSize: 15, color: '#1E4FA8', width: 90, paddingLeft: 12 }}>2848 架</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 700, top: 286, width: 520, height: 44, display: 'flex', flexDirection: 'row', alignItems: 'center' }}>
+    <Text style={{ fontSize: 16, color: '#1A2230', width: 140 }}>延误</Text>
+    <Box style={{ width: 26, height: 14, background: '#3D7BD9' }} />
+    <Text style={{ fontSize: 15, color: '#3D7BD9', width: 200, paddingLeft: 12 }}>8 班 · 320 分钟</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 700, top: 340, width: 520, height: 44, display: 'flex', flexDirection: 'row', alignItems: 'center' }}>
+    <Text style={{ fontSize: 16, color: '#1A2230', width: 140 }}>停飞</Text>
+    <Box style={{ width: 4, height: 14, background: '#8B97A8' }} />
+    <Text style={{ fontSize: 15, color: '#8B97A8', width: 200, paddingLeft: 12 }}>仅极端情形</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 402, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 420, width: 1160 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>为什么代价能压这么低</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 448, width: 1160 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.75 }}>处置按固定顺序试：先进时间窗，挪得开就只延误几分钟；挪不开再改航路，代价是绕飞距离；两者都不行才停飞。如果改成「遇险即取消」，同样的判定会让代价升到 30% 以上。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 560, width: 1160, height: 62, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>判得严，不代表代价高；顺序选错，才代表代价高。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>20 / 24</Text>
+  </Box>
+</Slide>

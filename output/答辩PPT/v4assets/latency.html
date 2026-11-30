@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;background:#fff;}
+  svg{display:block;}
+  text{font-family:"Microsoft YaHei","微软雅黑",sans-serif;}
+</style></head><body>
+<svg width="1400" height="679" viewBox="0 0 1400 679" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="1398" height="677" rx="10" fill="#F7F9FD" stroke="#D5DCEB"/>
+
+  <text x="30" y="52" font-size="38" font-weight="700" fill="#0E2A5A">梯度并发：8 并发吞吐见顶，16 并发只增延迟</text>
+
+  <g font-size="28" fill="#545A6E">
+    <line x1="900" y1="88" x2="944" y2="88" stroke="#1B3E8F" stroke-width="4"/>
+    <circle cx="922" cy="88" r="7" fill="#1B3E8F"/>
+    <text x="958" y="97">p50</text>
+    <line x1="1050" y1="88" x2="1094" y2="88" stroke="#5B3FD4" stroke-width="3.4" stroke-dasharray="9 7"/>
+    <circle cx="1072" cy="88" r="7" fill="#5B3FD4"/>
+    <text x="1108" y="97">p95</text>
+    <rect x="1206" y="74" width="24" height="24" fill="#0F8FB0" fill-opacity=".22"/>
+    <text x="1244" y="97">吞吐</text>
+  </g>
+
+  <g stroke="#E3E8F2" stroke-width="1.2">
+    <line x1="118" y1="170" x2="1300" y2="170"/>
+    <line x1="118" y1="266" x2="1300" y2="266"/>
+    <line x1="118" y1="362" x2="1300" y2="362"/>
+    <line x1="118" y1="458" x2="1300" y2="458"/>
+  </g>
+  <line x1="118" y1="554" x2="1300" y2="554" stroke="#B9C2D6" stroke-width="1.6"/>
+  <g font-size="26" fill="#83899E" text-anchor="end">
+    <text x="104" y="179">600</text>
+    <text x="104" y="275">450</text>
+    <text x="104" y="371">300</text>
+    <text x="104" y="467">150</text>
+    <text x="104" y="563">0</text>
+  </g>
+  <text x="40" y="563" font-size="26" fill="#83899E">ms</text>
+
+  <g font-size="26" fill="#83899E">
+    <text x="1312" y="563">0</text>
+    <text x="1312" y="467">10</text>
+    <text x="1312" y="371">20</text>
+    <text x="1312" y="275">30</text>
+    <text x="1312" y="179">40</text>
+  </g>
+  <text x="1312" y="600" font-size="26" fill="#83899E">rps</text>
+
+  <g fill="#0F8FB0" fill-opacity=".20">
+    <rect x="196" y="315" width="112" height="239"/>
+    <rect x="482" y="275" width="112" height="279"/>
+    <rect x="768" y="248" width="112" height="306"/>
+    <rect x="1054" y="256" width="112" height="298"/>
+  </g>
+  <g font-size="26" fill="#0F8FB0" text-anchor="middle">
+    <text x="252" y="622">24.9</text>
+    <text x="538" y="622">29.1</text>
+    <text x="824" y="622">31.9</text>
+    <text x="1110" y="622">31.0</text>
+  </g>
+
+  <g font-size="30" fill="#545A6E" text-anchor="middle">
+    <text x="252" y="588">2 并发</text>
+    <text x="538" y="588">4 并发</text>
+    <text x="824" y="588">8 并发</text>
+    <text x="1110" y="588">16 并发</text>
+  </g>
+
+  <polyline points="252,505 538,465 824,415 1110,292" fill="none" stroke="#1B3E8F" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#1B3E8F">
+    <circle cx="252" cy="505" r="9"/><circle cx="538" cy="465" r="9"/>
+    <circle cx="824" cy="415" r="9"/><circle cx="1110" cy="292" r="9"/>
+  </g>
+  <g font-size="30" font-weight="700" fill="#1B3E8F" text-anchor="middle">
+    <text x="252" y="484">52</text><text x="538" y="444">112</text>
+    <text x="824" y="394">188</text><text x="1082" y="272">372</text>
+  </g>
+
+  <polyline points="252,389 538,225 824,231 1110,143" fill="none" stroke="#5B3FD4" stroke-width="4"
+            stroke-dasharray="11 8" stroke-linejoin="round"/>
+  <g fill="#fff" stroke="#5B3FD4" stroke-width="4">
+    <circle cx="252" cy="389" r="8"/><circle cx="538" cy="225" r="8"/>
+    <circle cx="824" cy="231" r="8"/><circle cx="1110" cy="143" r="8"/>
+  </g>
+  <g font-size="30" font-weight="700" fill="#5B3FD4" text-anchor="middle">
+    <text x="252" y="366">226</text><text x="538" y="204">472</text>
+    <text x="824" y="210">463</text><text x="1134" y="154" text-anchor="start">596</text>
+  </g>
+
+  <line x1="30" y1="642" x2="1370" y2="642" stroke="#D5DCEB"/>
+  <text x="30" y="672" font-size="26" fill="#83899E">80 请求零错误零超时；16 并发延迟翻倍、吞吐不再涨 —— 退化形态是延迟，不是失败。</text>
+</svg>
+</body></html>

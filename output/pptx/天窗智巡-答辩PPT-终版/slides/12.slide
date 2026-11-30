@@ -1,0 +1,66 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>同一个输入，必须是同一个输出</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 做法</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>第三段</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>结论能不能被复核，取决于三样东西有没有同时钉住：数据、算法、气象通道。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 194, width: 340, height: 92, background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1E4FA8' }}>快照编号</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 470, top: 194, width: 340, height: 92, background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1E4FA8' }}>算法指纹</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 880, top: 194, width: 340, height: 92, background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1E4FA8' }}>气象通道</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 296, width: 1160, height: 40 }}>
+    <svg width={1160} height={40} viewBox='0 0 1160 40'>
+      <g stroke='#C9DAF3' strokeWidth='1.5' fill='none'>
+        <path d='M230 0 L230 14 L580 14 L580 26' />
+        <path d='M580 0 L580 26' />
+        <path d='M930 0 L930 14 L580 14' />
+      </g>
+      <polygon points='580,40 573,29 587,29' fill='#3D7BD9' />
+    </svg>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 380, top: 344, width: 520, height: 76, border: '2px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1E4FA8' }}>同一份运行计划</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 380, top: 430, width: 520, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8' }}>逐字节一致</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 452, width: 560, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 468, width: 560 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>现场能验的一步</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 492, width: 560 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.7 }}>三个编号填回同一个地址，重跑一次，输出与首次逐字节相同——不是「差不多」，是相同。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 660, top: 452, width: 560, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 660, top: 468, width: 560 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>日常能查的一步</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 660, top: 492, width: 560 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.7 }}>每一班都带着观测帧、阈值出处与算法版本；导出与日志回放读的是同一份记录。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 586, width: 1160, height: 56, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>这一条不提高精度，但决定了评委能不能在台上当场把结论重算一遍。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>13 / 24</Text>
+  </Box>
+</Slide>

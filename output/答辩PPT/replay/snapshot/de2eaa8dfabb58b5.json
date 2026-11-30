@@ -1,0 +1,1 @@
+{"status":"NOT_AIRBORNE","flightId":"NC-0169#0","minute":120,"note":"该班次在此刻不在飞（可能已到达或尚未起飞）；时间轴上换一分钟再取证。","llm":{"configured":true,"keySource":"file","model":"deepseek-chat","status":"READY","note":"大模型已配置（来源：config/secrets.env）：本页展示规则证据链，模型结论见「大模型取证」。"}}

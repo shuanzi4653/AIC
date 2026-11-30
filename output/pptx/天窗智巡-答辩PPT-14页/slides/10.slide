@@ -1,0 +1,78 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>全国一屏，四级同判据</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 效果</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>全国层</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>30 个省级单元、319 座城市、492 条航线，在同一张图上算完，切换层级只换数据切片。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 178, width: 660, height: 371, border: '1px solid #D6DCE5' }}>
+    <img src='assets/home_nation.jpg' style={{ width: 658, height: 369, objectFit: 'cover' }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 558, width: 660 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>线上实拍：全国态势首页，2026-11-13 05:05，319 城与 492 条航线同时上图。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 178, width: 460 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>往下钻一级，要等多久</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 210, width: 460, height: 180 }}>
+    <svg width={460} height={180} viewBox='0 0 460 180'>
+      <line x1='56' y1='12' x2='56' y2='150' stroke='#B7C2D0' strokeWidth='1' />
+      <rect x='78' y='18' width='260' height='22' fill='#1E4FA8' />
+      <rect x='78' y='56' width='84' height='22' fill='#3D7BD9' />
+      <rect x='78' y='94' width='63' height='22' fill='#3D7BD9' />
+      <rect x='78' y='132' width='58' height='22' fill='#3D7BD9' />
+      <line x1='56' y1='158' x2='440' y2='158' stroke='#D6DCE5' strokeWidth='1' />
+    </svg>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 226, width: 60 }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>全国</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 264, width: 60 }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>大区</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 302, width: 60 }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>省</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 340, width: 60 }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>市</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 1102, top: 220, width: 100 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>486 ms</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 924, top: 258, width: 90 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>157 ms</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 903, top: 296, width: 90 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>119 ms</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 898, top: 334, width: 90 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>109 ms</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 400, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 416, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.7 }}>最慢一级也在半秒内；单机 2 核、3.7 GB 可承载全量推理，不需要按行政区分片部署。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 500, width: 460 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8', lineHeight: 1.7 }}>同一帧下，模型单独拦下 35 架，占在飞 28%；该比例随帧内低能见度范围变化，不作为性能指标。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 640, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>10 / 14</Text>
+  </Box>
+</Slide>

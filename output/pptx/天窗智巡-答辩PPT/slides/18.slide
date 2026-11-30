@@ -1,0 +1,13 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 60, top: 150, width: 60, height: 4, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', left: 48, top: 196, width: 300, height: 250 }}>
+    <Text style={{ fontSize: 190, fontWeight: 'bold', color: '#E8EFF8', letterSpacing: -6 }}>04</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 356, top: 300, width: 2, height: 116, background: '#C8D6E2' }} />
+  <Box style={{ position: 'absolute', left: 396, top: 296, width: 780, height: 56 }}>
+    <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#12395C', letterSpacing: 2 }}>验证与成效</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 396, top: 364, width: 760, height: 60 }}>
+    <Text style={{ fontSize: 19, color: '#8B97A8', lineHeight: 1.5 }}>三组对照、两组结果；数字全部来自线上实测或既有实验记录。</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>十二条走廊，逐条标状态</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 做法</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>走廊页</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>清单、航路、段级明细，三块在同一屏上，从哪一条进都能落到同一张剖面。</Text>
+  </Box>
+
+  <img src='assets/s_corridor.jpg' style={{ position: 'absolute', left: 60, top: 172, width: 720, height: 420, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 598, width: 720 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>沈阳市域 12 条走廊，当前选中 NC-0210 镇江—沈阳，223.1 km，状态为暂停不可行</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 812, top: 168, width: 408 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>① 走廊清单</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.6, marginTop: 6 }}>12 条走廊逐条标状态：可飞、暂停不可行、无数据；每条后面跟里程与走廊编号。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 812, top: 290, width: 408 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>② 航路与限制区</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.6, marginTop: 6 }}>红圈是机场净空与临时限制区，与航路求交后算出穿越公里数，能绕多远由它决定。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 812, top: 412, width: 408 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>③ 段级明细</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.6, marginTop: 6 }}>选中走廊后给出总里程、高度带、穿越距离与 0 分钟延误——这个 0 是算出来的，不是填的。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 812, top: 534, width: 408, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 812, top: 552, width: 408 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8', lineHeight: 1.7 }}>这一页的每个数字都能点回站点报文与阈值出处。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 645, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 656, width: 800 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 656, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>5 / 14</Text>
+  </Box>
+</Slide>

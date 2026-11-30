@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  /* 直接用官方模板原图（1280×2881），内容层只贴在白区里，不改动模板任何部分。
+     白区实测：x 128–1144（宽 1017）、y 620–2351（高 1732），比例 1:1.703。
+     内容层 1280×2200（1:1.7188）按高度等比缩到 1732，左右各余 ~5 px 由白底补齐。 */
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1280px;height:2881px;background:#3b2593}
+  .stage{position:relative;width:1280px;height:2881px}
+  .stage > img{position:absolute;left:0;top:0;width:1280px;height:2881px;display:block}
+  .holder{position:absolute;left:128px;top:620px;width:1017px;height:1732px;overflow:hidden;background:#fff;border-radius:12px}
+  .holder iframe{width:1280px;height:2200px;border:0;display:block;transform:scale(.78727);transform-origin:top left}
+</style></head>
+<body>
+<div class="stage">
+  <img src="模板原图.jpg" alt="赛事模板">
+  <div class="holder"><iframe src="内容层.html" scrolling="no"></iframe></div>
+</div>
+</body></html>

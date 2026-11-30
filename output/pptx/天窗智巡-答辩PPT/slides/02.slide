@@ -1,0 +1,50 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 60, top: 128, width: 300, height: 124 }}>
+    <Text style={{ fontSize: 46, fontWeight: 'bold', color: '#12395C', letterSpacing: 6 }}>目 录</Text>
+    <Box style={{ width: 72, height: 3, background: '#1E4FA8', marginTop: 14 }} />
+    <Text style={{ fontSize: 14, color: '#8B97A8', letterSpacing: 3, marginTop: 12 }}>CONTENTS</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 420, top: 140, width: 800, display: 'flex', flexDirection: 'column' }}>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, borderTop: '1px solid #E5E7EB', borderBottom: '1px solid #E5E7EB' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 76 }}>01</Text>
+      <Box style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
+        <Text style={{ fontSize: 26, color: '#1A2230' }}>问题与需求</Text>
+        <Text style={{ fontSize: 13, color: '#8B97A8', letterSpacing: 1.6, marginTop: 4 }}>PROBLEM &amp; REQUIREMENTS</Text>
+      </Box>
+      <Text style={{ fontSize: 18, color: '#8B97A8' }}>03</Text>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, borderBottom: '1px solid #E5E7EB' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 76 }}>02</Text>
+      <Box style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
+        <Text style={{ fontSize: 26, color: '#1A2230' }}>方法与技术路线</Text>
+        <Text style={{ fontSize: 13, color: '#8B97A8', letterSpacing: 1.6, marginTop: 4 }}>METHOD &amp; PIPELINE</Text>
+      </Box>
+      <Text style={{ fontSize: 18, color: '#8B97A8' }}>07</Text>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, borderBottom: '1px solid #E5E7EB' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 76 }}>03</Text>
+      <Box style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
+        <Text style={{ fontSize: 26, color: '#1A2230' }}>系统实现与部署</Text>
+        <Text style={{ fontSize: 13, color: '#8B97A8', letterSpacing: 1.6, marginTop: 4 }}>SYSTEM &amp; DEPLOYMENT</Text>
+      </Box>
+      <Text style={{ fontSize: 18, color: '#8B97A8' }}>14</Text>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, borderBottom: '1px solid #E5E7EB' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 76 }}>04</Text>
+      <Box style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
+        <Text style={{ fontSize: 26, color: '#1A2230' }}>验证与成效</Text>
+        <Text style={{ fontSize: 13, color: '#8B97A8', letterSpacing: 1.6, marginTop: 4 }}>VALIDATION &amp; RESULTS</Text>
+      </Box>
+      <Text style={{ fontSize: 18, color: '#8B97A8' }}>18</Text>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, borderBottom: '1px solid #E5E7EB' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 76 }}>05</Text>
+      <Box style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
+        <Text style={{ fontSize: 26, color: '#1A2230' }}>边界与展望</Text>
+        <Text style={{ fontSize: 13, color: '#8B97A8', letterSpacing: 1.6, marginTop: 4 }}>LIMITS &amp; OUTLOOK</Text>
+      </Box>
+      <Text style={{ fontSize: 18, color: '#8B97A8' }}>22</Text>
+    </Box>
+  </Box>
+</Slide>

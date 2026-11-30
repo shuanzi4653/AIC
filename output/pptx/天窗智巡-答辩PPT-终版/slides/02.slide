@@ -1,0 +1,71 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 60, top: 62, width: 340 }}>
+    <Text style={{ fontSize: 15, color: '#1E4FA8', letterSpacing: 2.4, fontWeight: 'bold' }}>目　录</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 340, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 132, width: 400 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8', lineHeight: 1.9 }}>四部分，十八页正文。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 160, width: 400 }}>
+    <Text style={{ fontSize: 15, color: '#8B97A8', lineHeight: 1.9 }}>每一部分只回答一个问题。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 560, top: 122, width: 660, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 560, top: 144, width: 60 }}>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#3D7BD9' }}>01</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 142, width: 260 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230', letterSpacing: 1 }}>问题</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 186, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>一条航路上，天气从哪一步开始不可信</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1160, top: 150, width: 60 }}>
+    <Text style={{ fontSize: 20, color: '#8B97A8' }}>03</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 560, top: 254, width: 660, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 560, top: 276, width: 60 }}>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#3D7BD9' }}>02</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 274, width: 260 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230', letterSpacing: 1 }}>做法</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 318, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>三个可以当场验证的设计</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1160, top: 282, width: 60 }}>
+    <Text style={{ fontSize: 20, color: '#8B97A8' }}>07</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 560, top: 386, width: 660, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 560, top: 408, width: 60 }}>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#3D7BD9' }}>03</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 406, width: 260 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230', letterSpacing: 1 }}>效果</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 450, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>一套案例、一套全国，分别计数</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1160, top: 414, width: 60 }}>
+    <Text style={{ fontSize: 20, color: '#8B97A8' }}>14</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 560, top: 518, width: 660, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 560, top: 540, width: 60 }}>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#3D7BD9' }}>04</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 538, width: 260 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230', letterSpacing: 1 }}>边界</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 656, top: 582, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>哪些地方我们会说「不知道」</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1160, top: 546, width: 60 }}>
+    <Text style={{ fontSize: 20, color: '#8B97A8' }}>18</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 560, top: 620, width: 660, height: 1, background: '#E5E7EB' }} />
+</Slide>

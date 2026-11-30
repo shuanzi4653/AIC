@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:700px; height:548px; background:#FFFFFF;
+    font-family:"Microsoft YaHei UI","Microsoft YaHei",sans-serif; }
+  svg { display:block; }
+  text { font-family:"Microsoft YaHei UI","Microsoft YaHei",sans-serif; }
+</style>
+</head>
+<body>
+<svg width="700" height="548" viewBox="0 0 700 548" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="m1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 1 L6 3.5 L0 6" stroke="#98A0C8" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    </marker>
+  </defs>
+
+  <text x="18" y="26" font-size="16" font-weight="700" fill="#12143A">系统总体架构</text>
+  <text x="18" y="44" font-size="11" fill="#6F74A0">三层结构，端侧承担离线复核</text>
+
+  <rect x="16" y="54" width="668" height="116" rx="7" fill="#F6F8FC" stroke="#D8DDEC"/>
+  <text x="28" y="72" font-size="11.5" font-weight="700" fill="#3A5FB0">采集层</text>
+  <g font-size="11">
+    <rect x="28" y="78" width="124" height="80" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="36" y="97" font-size="11.5" font-weight="700" fill="#1B3E8F">地面实况</text>
+    <text x="36" y="114" fill="#5A5F8A">METAR / ASOS</text>
+    <text x="36" y="131" fill="#5A5F8A">逐时 · 单站</text>
+    <text x="36" y="148" fill="#8A90B8">标签与定标</text>
+
+    <rect x="160" y="78" width="124" height="80" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="168" y="97" font-size="11.5" font-weight="700" fill="#1B3E8F">逐时模式场</text>
+    <text x="168" y="114" fill="#5A5F8A">319 城 · 逐时</text>
+    <text x="168" y="131" fill="#5A5F8A">公开接口</text>
+    <text x="168" y="148" fill="#8A90B8">模型输入</text>
+
+    <rect x="292" y="78" width="124" height="80" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="300" y="97" font-size="11.5" font-weight="700" fill="#1B3E8F">雷达反射率</text>
+    <text x="300" y="114" fill="#5A5F8A">组网网格 · 6 min</text>
+    <text x="300" y="131" fill="#5A5F8A">16 位整数</text>
+    <text x="300" y="148" fill="#8A90B8">判定数值源</text>
+
+    <rect x="424" y="78" width="124" height="80" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="432" y="97" font-size="11.5" font-weight="700" fill="#1B3E8F">雷达图像</text>
+    <text x="432" y="114" fill="#5A5F8A">已上色 PNG</text>
+    <text x="432" y="131" fill="#5A5F8A">逐色反查</text>
+    <text x="432" y="148" fill="#8A90B8">仅叠显</text>
+
+    <rect x="556" y="78" width="116" height="80" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="564" y="97" font-size="11.5" font-weight="700" fill="#1B3E8F">地理与行政</text>
+    <text x="564" y="114" fill="#5A5F8A">航线 · 城市</text>
+    <text x="564" y="131" fill="#5A5F8A">机场 · DEM</text>
+    <text x="564" y="148" fill="#8A90B8">走廊几何</text>
+  </g>
+
+  <rect x="16" y="186" width="668" height="182" rx="7" fill="#F6F8FC" stroke="#D8DDEC"/>
+  <text x="28" y="204" font-size="11.5" font-weight="700" fill="#5B3FD4">计算层</text>
+
+  <rect x="28" y="210" width="352" height="148" rx="6" fill="#FFFFFF" stroke="#CFC6F2"/>
+  <rect x="28" y="210" width="352" height="22" rx="6" fill="#EFEBFF"/>
+  <rect x="28" y="226" width="352" height="6" fill="#EFEBFF"/>
+  <text x="38" y="226" font-size="11.5" font-weight="700" fill="#4B32B8">Python 服务　判据 · 概率 · 几何 · 处置</text>
+  <g font-size="10.5" fill="#5A5F8A">
+    <rect x="38" y="240" width="160" height="34" rx="4" fill="#FAFAFF" stroke="#DDD6F7"/>
+    <text x="46" y="256" font-weight="700" fill="#333A6B">probability</text>
+    <text x="46" y="270">28 维逻辑回归 + 保序回归</text>
+
+    <rect x="206" y="240" width="164" height="34" rx="4" fill="#FAFAFF" stroke="#DDD6F7"/>
+    <text x="214" y="256" font-weight="700" fill="#333A6B">corridor</text>
+    <text x="214" y="270">逐 5 km 采样 · 最差段定档</text>
+
+    <rect x="38" y="280" width="160" height="34" rx="4" fill="#FAFAFF" stroke="#DDD6F7"/>
+    <text x="46" y="296" font-weight="700" fill="#333A6B">verdict</text>
+    <text x="46" y="310">阈值判据 · 单调融合</text>
+
+    <rect x="206" y="280" width="164" height="34" rx="4" fill="#FAFAFF" stroke="#DDD6F7"/>
+    <text x="214" y="296" font-weight="700" fill="#333A6B">nation / zones</text>
+    <text x="214" y="310">四级切片 · 净空求交</text>
+  </g>
+  <text x="38" y="340" font-size="10.5" fill="#8A90B8">纯 Python 前向，不依赖科学计算框架</text>
+
+  <rect x="392" y="210" width="150" height="148" rx="6" fill="#FFFFFF" stroke="#C3D9E8"/>
+  <rect x="392" y="210" width="150" height="22" rx="6" fill="#E8F5FA"/>
+  <rect x="392" y="226" width="150" height="6" fill="#E8F5FA"/>
+  <text x="402" y="226" font-size="11.5" font-weight="700" fill="#0B7A97">Java 服务</text>
+  <g font-size="10.5" fill="#5A5F8A">
+    <text x="402" y="252">会话 · 台账 · 导出</text>
+    <text x="402" y="270">鉴权 · Flyway 迁移</text>
+    <text x="402" y="288">热路径字节透传</text>
+    <text x="402" y="306">ETag / 304 协商</text>
+    <text x="402" y="324">安全响应头</text>
+  </g>
+
+  <rect x="554" y="210" width="118" height="148" rx="6" fill="#FFFFFF" stroke="#F0C9C9" stroke-dasharray="4 3"/>
+  <text x="564" y="226" font-size="11.5" font-weight="700" fill="#9B3B3B">端侧节点</text>
+  <g font-size="10.5" fill="#5A5F8A">
+    <text x="564" y="248">ESP32-S3</text>
+    <text x="564" y="265">16 MB / 8 MB</text>
+    <text x="564" y="282">28.6k 节点</text>
+    <text x="564" y="299">单次 8.7 ms</text>
+    <text x="564" y="316">四档判决</text>
+    <text x="564" y="338" fill="#9B3B3B">716 692 B</text>
+  </g>
+
+  <rect x="16" y="384" width="668" height="120" rx="7" fill="#F6F8FC" stroke="#D8DDEC"/>
+  <text x="28" y="402" font-size="11.5" font-weight="700" fill="#0B7A97">呈现层　Vue 3 / Vite　SVG 逐帧渲染 319 节点、492 条航线</text>
+  <g font-size="11">
+    <rect x="28" y="412" width="124" height="76" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="36" y="433" font-weight="700" fill="#1B3E8F">态势</text>
+    <text x="36" y="451" fill="#5A5F8A">全国至市四级</text>
+    <text x="36" y="469" fill="#8A90B8">航线与净空</text>
+
+    <rect x="160" y="412" width="124" height="76" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="168" y="433" font-weight="700" fill="#1B3E8F">走廊</text>
+    <text x="168" y="451" fill="#5A5F8A">逐 5 km 剖面</text>
+    <text x="168" y="469" fill="#8A90B8">回波压线段</text>
+
+    <rect x="292" y="412" width="124" height="76" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="300" y="433" font-weight="700" fill="#1B3E8F">推演</text>
+    <text x="300" y="451" fill="#5A5F8A">八段判定链路</text>
+    <text x="300" y="469" fill="#8A90B8">逐段可展开</text>
+
+    <rect x="424" y="412" width="124" height="76" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="432" y="433" font-weight="700" fill="#1B3E8F">台账</text>
+    <text x="432" y="451" fill="#5A5F8A">申请·计划·实际</text>
+    <text x="432" y="469" fill="#8A90B8">处置档</text>
+
+    <rect x="556" y="412" width="116" height="76" rx="5" fill="#FFFFFF" stroke="#C6D0E8"/>
+    <text x="564" y="433" font-weight="700" fill="#1B3E8F">口径</text>
+    <text x="564" y="451" fill="#5A5F8A">分子·分母·出处</text>
+    <text x="564" y="469" fill="#8A90B8">四类来源</text>
+  </g>
+
+  <path d="M350 170 L350 184" stroke="#98A0C8" stroke-width="1.3" marker-end="url(#m1)"/>
+  <path d="M350 368 L350 382" stroke="#98A0C8" stroke-width="1.3" marker-end="url(#m1)"/>
+  <text x="358" y="180" font-size="10" fill="#8A90B8">逐帧要素</text>
+  <text x="358" y="378" font-size="10" fill="#8A90B8">JSON 载荷</text>
+  <text x="16" y="524" font-size="10.5" fill="#8A90B8">端侧节点以同一批样本作离线复核，与云端并列而非替代；两服务共用一份判据常量。</text>
+</svg>
+</body>
+</html>

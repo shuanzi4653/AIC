@@ -1,0 +1,72 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>不可飞暴露 2,640 → 0，代价 0.1%</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>04 · 验证与成效</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 92, width: 1160, height: 50, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>结果一</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>2025-01-05 沈阳大雾反事实重放，7,760 班次；判据开启前后各跑一遍。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 166, width: 1160, display: 'flex', flexDirection: 'row', alignItems: 'flex-end' }}>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-end', gap: 8 }}>
+      <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#D9534F', lineHeight: 1 }}>0</Text>
+      <Text style={{ fontSize: 15, color: '#8B97A8', marginBottom: 5 }}>架次不可飞暴露（原 2,640）</Text>
+    </Box>
+    <Box style={{ width: 1, height: 46, background: '#E5E7EB', margin: '0 40px' }} />
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-end', gap: 8 }}>
+      <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>3,048</Text>
+      <Text style={{ fontSize: 15, color: '#8B97A8', marginBottom: 5 }}>班次改判</Text>
+    </Box>
+    <Box style={{ width: 1, height: 46, background: '#E5E7EB', margin: '0 40px' }} />
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-end', gap: 8 }}>
+      <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>0.1%</Text>
+      <Text style={{ fontSize: 15, color: '#8B97A8', marginBottom: 5 }}>占计划总时长的代价</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 284, width: 560, height: 250 }}>
+    <Chart
+      style={{ width: 560, height: 250 }}
+      chartType='barChart'
+      barDirection='column'
+      grouping='stacked'
+      title='3,048 班改判的构成'
+      titleColor='#1A2230'
+      showLegend={true}
+      showDataLabels={true}
+      legendColor='#4A5568'
+      axisColor='#8B97A8'
+      dataLabelColor='#FFFFFF'
+      colors={['#1E4FA8', '#3D7BD9']}
+      background='#FFFFFF'
+      data={[
+        ['来源', '观测触发', '概率触发'],
+        ['改判班次', 2640, 408],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 660, top: 284, width: 560, height: 250, display: 'flex', flexDirection: 'column' }}>
+    {[
+      { t: '改航 2,848 架次', d: '改走备选走廊，航程增加但仍在可飞区。' },
+      { t: '延误 8 班 · 320 分钟', d: '改时隙优先于改航，只有少数班次需要推迟。' },
+      { t: '取消 0 班', d: '受约束期望损失剔除取消项；两条触发通路占比 86.6% / 13.4%。' },
+    ].map((r, i) => (
+      <Box key={i} style={{ display: 'flex', flexDirection: 'column', gap: 5, paddingTop: i ? 12 : 0, paddingBottom: 12, borderBottom: i < 2 ? '1px solid #F0F2F5' : 'none' }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A2230' }}>{r.t}</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568', lineHeight: 1.45 }}>{r.d}</Text>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 566, width: 1160, height: 52, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>暴露清零来自判据与几何，<span style={{ fontWeight: 'bold' }}>408 班是模型额外加严的部分</span>；两笔分开记账，不合并成一个"效果"。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>20 / 25</Text>
+  </Box>
+</Slide>

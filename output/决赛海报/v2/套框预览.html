@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>天窗智巡 · 海报套框预览</title>
+<style>
+  /* 成品：70 × 119 cm（1 : 1.7），20 px/cm → 1400 × 2380。
+     白区 64 × 110 cm = 1280 × 2200，居中：左右各 3 cm、上 5 cm、下 4 cm。
+     外框紫色与版式照赛事模板；底部灯塔为示意图形，正式印刷请替换为官方素材。 */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1400px; height: 2380px; }
+  body { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+
+  .frame {
+    width: 1400px; height: 2380px; position: relative; overflow: hidden;
+    background: linear-gradient(160deg, #4b2f92 0%, #5b3fb5 42%, #6a4cc4 72%, #4a2f8c 100%);
+  }
+
+  /* 顶部条 */
+  .hd { position: absolute; left: 60px; right: 60px; top: 26px; height: 66px; display: flex; align-items: center; color: #fff; }
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo .mark {
+    width: 40px; height: 40px; border-radius: 8px; background: rgba(255,255,255,.16);
+    display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; letter-spacing: .5px;
+  }
+  .logo .txt b { display: block; font-size: 17px; letter-spacing: 3px; }
+  .logo .txt span { display: block; font-size: 8px; letter-spacing: 1.6px; opacity: .75; margin-top: 2px; }
+  .hd .right { margin-left: auto; text-align: right; font-size: 13px; line-height: 1.55; opacity: .95; }
+  .hd .right b { font-weight: 700; }
+  .hd .mid { position: absolute; left: 50%; transform: translateX(-50%); font-size: 15px; letter-spacing: 4px; opacity: .85; }
+
+  /* 白区容器 */
+  .paper {
+    position: absolute; left: 60px; top: 96px; width: 1280px; height: 2200px;
+    background: #fff; border-radius: 6px; overflow: hidden;
+    box-shadow: 0 4px 16px rgba(20, 8, 60, .22);
+  }
+  .paper iframe { display: block; width: 1280px; height: 2200px; border: 0; }
+
+  /* 底部：灯塔示意 + 校名 + 口号 */
+  .ft { position: absolute; left: 60px; right: 60px; bottom: 10px; height: 66px; color: #fff; }
+  .ft .waves { position: absolute; left: -60px; right: -60px; bottom: 0; height: 46px; opacity: .5; }
+  .ft .row { position: relative; display: flex; align-items: flex-end; height: 100%; }
+  .ft .uni { font-size: 15px; letter-spacing: 2px; opacity: .9; }
+  .ft .slogan { position: absolute; left: 50%; transform: translateX(-50%); font-size: 13px; letter-spacing: 6px; opacity: .8; }
+  .ft .tag { margin-left: auto; font-size: 12px; letter-spacing: 3px; opacity: .8; }
+</style>
+</head>
+<body>
+<div class="frame">
+
+  <div class="hd">
+    <div class="logo">
+      <div class="mark">AiC</div>
+      <div class="txt"><b>数智者 · 驭未来</b><span>AIC ALGORITHM COMPETITION</span></div>
+    </div>
+    <div class="mid">算法主题赛 · 智慧气象</div>
+    <div class="right">
+      <b>2026 第八届全球校园人工智能算法精英大赛</b><br>
+      全国总决赛 · 南京信息工程大学
+    </div>
+  </div>
+
+  <div class="paper">
+    <iframe src="内容层.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="ft">
+    <svg class="waves" viewBox="0 0 1400 46" preserveAspectRatio="none">
+      <path d="M0,30 C120,14 240,42 360,30 C480,18 600,44 720,30 C840,16 960,42 1080,30 C1200,18 1320,40 1400,28"
+            fill="none" stroke="#ffffff" stroke-width="2" opacity=".65"/>
+      <path d="M0,40 C140,28 260,48 380,38 C500,28 620,48 740,38 C860,28 980,48 1100,38 C1220,28 1330,44 1400,36"
+            fill="none" stroke="#ffffff" stroke-width="1.4" opacity=".4"/>
+    </svg>
+    <div class="row">
+      <div class="uni">南京信息工程大学</div>
+      <div class="slogan">创新引领 · 智汇气象</div>
+      <div class="tag">算法主题赛</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

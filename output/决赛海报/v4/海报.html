@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>天窗智巡 · 决赛海报 64×108.8cm · v4</title>
+<style>
+  /* 64 cm × 108.8 cm（1:1.7），1 cm = 30 px → 1920 × 3264；@2x 出 3840×6528（150 dpi）
+     正文字号下限 26 px ≈ 8.7 mm，展板 1–2 m 外可读 */
+  @page { size: 64cm 108.8cm; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 3264px; background: #FFFFFF; }
+  body {
+    font-family: "HarmonyOS Sans SC", "Microsoft YaHei UI", "Microsoft YaHei",
+      "Source Han Sans SC", "Noto Sans SC", system-ui, sans-serif;
+    color: #16173F; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  .poster { position: relative; width: 1920px; height: 3264px; overflow: hidden; background: #FFFFFF; }
+
+  /* 底纹：点阵 + 三处光晕 */
+  .dots { position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(27,62,143,.055) 1.2px, transparent 1.2px);
+    background-size: 34px 34px;
+    -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.55) 26%, rgba(0,0,0,0) 46%,
+      rgba(0,0,0,0) 72%, rgba(0,0,0,.5) 92%, rgba(0,0,0,.5) 100%);
+            mask-image: linear-gradient(180deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.55) 26%, rgba(0,0,0,0) 46%,
+      rgba(0,0,0,0) 72%, rgba(0,0,0,.5) 92%, rgba(0,0,0,.5) 100%); }
+  .aura { position: absolute; pointer-events: none; }
+  .a1 { left: -360px; top: -320px; width: 1180px; height: 1180px;
+    background: radial-gradient(circle, rgba(108,76,241,.11) 0%, rgba(108,76,241,0) 62%); }
+  .a2 { right: -420px; top: 860px; width: 1280px; height: 1280px;
+    background: radial-gradient(circle, rgba(15,163,200,.09) 0%, rgba(15,163,200,0) 64%); }
+  .a3 { left: -320px; bottom: -340px; width: 1080px; height: 1080px;
+    background: radial-gradient(circle, rgba(27,62,143,.09) 0%, rgba(27,62,143,0) 66%); }
+
+  /* ① 名区 */
+  .title { position: absolute; left: 96px; top: 74px; font-size: 152px; line-height: 1; font-weight: 800;
+    letter-spacing: 10px; color: #12143A; }
+  .title em { font-style: normal;
+    background: linear-gradient(96deg, #1B3E8F 0%, #6C4CF1 54%, #0FA3C8 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .subtitle { position: absolute; left: 102px; top: 246px; font-size: 47px; font-weight: 400;
+    letter-spacing: 7px; color: #3A3F73; }
+  .hairline { position: absolute; left: 102px; top: 312px; width: 520px; height: 4px; border-radius: 2px;
+    background: linear-gradient(90deg, #1B3E8F, #6C4CF1 48%, rgba(15,163,200,0)); }
+  .lede { position: absolute; left: 102px; top: 334px; width: 1240px; font-size: 28px; line-height: 1.62;
+    color: #454A7A; letter-spacing: .3px; }
+  .lede b { color: #1B3E8F; font-weight: 700; }
+  .policy { position: absolute; left: 102px; top: 442px; width: 1260px; font-size: 24px; line-height: 1.3;
+    color: #8389AE; letter-spacing: 0; white-space: nowrap; }
+  .policy i { font-style: normal; color: rgba(108,76,241,.5); margin: 0 14px; }
+  .sketch { position: absolute; right: 62px; top: -34px; width: 500px; height: 500px;
+    mix-blend-mode: multiply; opacity: 1; filter: contrast(1.2) saturate(1.15); }
+
+  /* ② 数字条 */
+  .stats { position: absolute; left: 96px; top: 530px; width: 1728px; height: 170px;
+    display: flex; align-items: center; border-radius: 18px;
+    background: linear-gradient(100deg, #FAF9FF 0%, #F7FAFE 52%, #F4FBFD 100%);
+    border: 1px solid rgba(108,76,241,.14);
+    box-shadow: 0 10px 26px rgba(18,20,58,.05); }
+  .stat { flex: 1; text-align: center; position: relative; }
+  .stat + .stat::before { content: ""; position: absolute; left: 0; top: 26px; bottom: 26px; width: 1px;
+    background: linear-gradient(180deg, rgba(108,76,241,0), rgba(108,76,241,.30), rgba(108,76,241,0)); }
+  .stat.split::before { width: 3px; border-radius: 2px; top: 18px; bottom: 18px;
+    background: linear-gradient(180deg, rgba(15,163,200,0), rgba(15,163,200,.55), rgba(108,76,241,.55),
+      rgba(108,76,241,0)); }
+  .stat b { display: block; font-size: 74px; line-height: 1; font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    background: linear-gradient(180deg, #1B3E8F, #6C4CF1);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .stat b small { font-size: 36px; font-weight: 700; letter-spacing: 0; vertical-align: 6px; }
+  .stat span { display: block; margin-top: 14px; font-size: 26px; color: #5E6394; letter-spacing: 2px; }
+
+  /* ③ 主视觉 */
+  .frame { position: absolute; border-radius: 18px; overflow: hidden; background: #0B1230;
+    box-shadow: 0 22px 52px rgba(18,20,58,.20), 0 5px 14px rgba(18,20,58,.10);
+    border: 1px solid rgba(108,76,241,.16); }
+  .frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .frame::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px;
+    background: linear-gradient(90deg, #6C4CF1, #0FA3C8); opacity: .5; pointer-events: none; }
+  .hero { left: 96px; top: 740px; width: 1150px; height: 700px; }
+  .hero img { object-position: 50% 58%; }
+
+  .note-hero { position: absolute; left: 1282px; top: 740px; width: 542px; height: 700px;
+    display: flex; flex-direction: column; background: #FBFAFF;
+    border: 1px solid rgba(108,76,241,.16); border-radius: 16px; padding: 34px 34px 28px 38px;
+    box-shadow: 0 16px 36px rgba(18,20,58,.06); }
+  .note-hero::before { content: ""; position: absolute; left: 0; top: 34px; bottom: 34px; width: 6px;
+    background: linear-gradient(180deg, #6C4CF1, #0FA3C8); border-radius: 0 3px 3px 0; }
+  .note-hero h4 { font-size: 36px; font-weight: 700; color: #12143A; letter-spacing: 1px; }
+  .note-hero .sub { margin-top: 10px; font-size: 24px; color: #6F74A0; letter-spacing: .5px; line-height: 1.4; }
+  .note-hero ul { margin-top: 26px; list-style: none; }
+  .note-hero li { position: relative; padding-left: 26px; margin-bottom: 22px;
+    font-size: 26px; line-height: 1.46; color: #333A6B; }
+  .note-hero li::before { content: ""; position: absolute; left: 0; top: 13px; width: 10px; height: 10px;
+    border-radius: 50%; background: #6C4CF1; }
+  .note-hero li:nth-child(2)::before { background: #4A62C8; }
+  .note-hero li:nth-child(3)::before { background: #0FA3C8; }
+  .note-hero li:nth-child(4)::before { background: #8B6BF5; }
+  .note-hero li b { color: #1B3E8F; font-weight: 700; }
+  .note-meta { margin-top: auto; border-top: 2px dashed rgba(108,76,241,.24); padding-top: 16px; }
+  .note-meta div { display: flex; justify-content: space-between; align-items: baseline; padding: 7px 0;
+    font-size: 23px; color: #6F74A0; }
+  .note-meta b { font-size: 24px; color: #1B1C4A; font-weight: 700; }
+  .note-hero .foot-note { margin-top: 16px; padding-top: 14px; border-top: 2px dashed rgba(108,76,241,.24);
+    font-size: 21px; color: #858BB0; line-height: 1.5; }
+
+  /* ④ 三组图文（左右交替） */
+  .pair { position: absolute; left: 96px; width: 1728px; height: 380px; }
+  .pair .frame { left: 0; top: 0; width: 900px; height: 380px; }
+  .pair .note { position: absolute; width: 790px; height: 244px; top: 68px;
+    background: #FFFFFF; border: 1px solid rgba(108,76,241,.18); border-radius: 14px;
+    padding: 30px 34px 26px 38px; box-shadow: 0 12px 28px rgba(18,20,58,.07); }
+  .pair .note::before { content: ""; position: absolute; left: 0; top: 32px; bottom: 32px; width: 5px;
+    background: linear-gradient(180deg, #6C4CF1, #0FA3C8); border-radius: 0 2px 2px 0; }
+  .pair .note h5 { font-size: 34px; font-weight: 700; color: #16173F; letter-spacing: .5px; }
+  .pair .note p { margin-top: 13px; font-size: 27px; line-height: 1.46; color: #4E5486; }
+  .pair .note p b { color: #1B3E8F; font-weight: 700; }
+  .pair .note .idx { position: absolute; right: 26px; top: 12px; font-size: 54px; font-weight: 800;
+    color: rgba(108,76,241,.10); letter-spacing: 2px; z-index: 0; }
+  .pair .note h5, .pair .note p { position: relative; z-index: 1; }
+  .pair.left .note { left: 938px; }
+  .pair.right .frame { left: 828px; }
+  .pair.right .note { left: 0; }
+  .p1 { top: 1480px; }
+  .p2 { top: 1876px; }
+  .p3 { top: 2272px; }
+
+  .g1 img { object-position: 50% 42%; }
+  .g2 img { object-position: 50% 44%; }
+  .pair.blank .frame { background: #F8F9FD; border: 1px solid rgba(108,76,241,.10);
+    box-shadow: 0 10px 24px rgba(18,20,58,.05); }
+  .pair.blank .frame::after { opacity: .18; }
+
+  /* p3 端侧：数据卡（硬件照片到位后整体替换为 img） */
+  .slot-blank { width: 100%; height: 100%; background: #F8F9FD; }
+  .edge-card { width: 100%; height: 100%; background: linear-gradient(135deg, #0D1436 0%, #131A44 52%, #0B1B33 100%);
+    padding: 34px 38px; display: flex; flex-direction: column; color: #E8ECFF; position: relative; }
+  .edge-card::after { content: ""; position: absolute; right: -80px; top: -80px; width: 300px; height: 300px;
+    border-radius: 50%; background: radial-gradient(circle, rgba(108,76,241,.28), rgba(108,76,241,0) 68%); }
+  .edge-h { display: flex; align-items: baseline; gap: 14px; }
+  .edge-h b { font-size: 30px; font-weight: 700; letter-spacing: 2px; color: #FFFFFF; }
+  .edge-h span { font-size: 22px; color: #8E97C8; letter-spacing: 1px; }
+  .edge-row { display: flex; gap: 26px; margin-top: 26px; }
+  .edge-kpi { flex: 1; background: rgba(255,255,255,.055); border: 1px solid rgba(140,160,255,.18);
+    border-radius: 12px; padding: 18px 18px 16px; }
+  .edge-kpi em { display: block; font-style: normal; font-size: 21px; color: #9AA4D2; letter-spacing: 1px; }
+  .edge-kpi b { display: block; margin-top: 8px; font-size: 40px; font-weight: 800; line-height: 1;
+    font-variant-numeric: tabular-nums;
+    background: linear-gradient(180deg, #FFFFFF, #A9C4FF); -webkit-background-clip: text; background-clip: text;
+    color: transparent; }
+  .edge-kpi i { display: block; margin-top: 8px; font-style: normal; font-size: 20px; color: #7E88B8; }
+  .edge-bars { margin-top: 26px; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+  .bar-row { display: flex; align-items: center; gap: 16px; }
+  .bar-row span { width: 168px; font-size: 21px; color: #9AA4D2; letter-spacing: .5px; }
+  .bar-track { flex: 1; height: 12px; border-radius: 6px; background: rgba(255,255,255,.09); overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, #6C4CF1, #0FA3C8); }
+  .bar-row b { width: 96px; text-align: right; font-size: 22px; color: #C9D3FF; font-weight: 700; }
+  .edge-foot { margin-top: 16px; padding-top: 13px; border-top: 1px solid rgba(140,160,255,.16);
+    font-size: 21px; color: #7E88B8; letter-spacing: .4px; }
+  .edge-foot u { text-decoration: none; color: #8FB0FF; }
+
+  /* ⑤ 判定链路 */
+  .sec-h { position: absolute; left: 96px; display: flex; align-items: baseline; gap: 22px; }
+  .sec-h h3 { font-size: 46px; font-weight: 800; letter-spacing: 4px; color: #12143A; }
+  .sec-h p { font-size: 25px; color: #6F74A0; letter-spacing: .5px; }
+  .sec-h::before { content: ""; position: absolute; left: -18px; top: 8px; bottom: 4px; width: 6px;
+    border-radius: 3px; background: linear-gradient(180deg, #6C4CF1, #0FA3C8); }
+  .flow-h { top: 2676px; }
+  .deco-flow { position: absolute; right: 96px; top: 2692px; width: 452px; height: 38px; }
+
+  .steps { position: absolute; left: 96px; top: 2734px; width: 1728px; height: 224px; display: flex; gap: 18px; }
+  .step { flex: 1; position: relative; background: #FFFFFF; border: 1px solid rgba(108,76,241,.18);
+    border-radius: 14px; padding: 16px 18px 14px; box-shadow: 0 10px 22px rgba(18,20,58,.06); }
+  .step::before { content: ""; position: absolute; left: 18px; top: 0; width: 62px; height: 4px;
+    border-radius: 0 0 2px 2px; background: linear-gradient(90deg, #6C4CF1, #0FA3C8); }
+  .step:not(:last-child)::after { content: ""; position: absolute; right: -12px; top: 104px; width: 8px; height: 8px;
+    border-top: 2px solid rgba(108,76,241,.45); border-right: 2px solid rgba(108,76,241,.45);
+    transform: rotate(45deg); }
+  .step .no { font-size: 19px; font-weight: 700; letter-spacing: 3px; color: #6C4CF1; }
+  .step .ico { margin: 8px 0 6px; width: 34px; height: 34px; display: block; }
+  .step h4 { font-size: 26px; font-weight: 700; color: #16173F; letter-spacing: .5px; }
+  .step p { margin-top: 8px; font-size: 24px; line-height: 1.38; color: #545A88; }
+
+  .io-bar { position: absolute; left: 96px; top: 2974px; width: 1728px; height: 74px; border-radius: 14px;
+    display: flex; align-items: center; gap: 22px; padding: 0 34px;
+    background: linear-gradient(96deg, #F7F5FF 0%, #F4FAFD 100%);
+    border: 1px solid rgba(108,76,241,.14); }
+  .io-bar .label { font-size: 22px; font-weight: 800; letter-spacing: 4px; color: #6C4CF1; flex: none; }
+  .io-bar .txt { font-size: 26px; color: #2E3468; letter-spacing: .3px; }
+  .io-bar .to { flex: 1; height: 3px; position: relative;
+    background: linear-gradient(90deg, rgba(108,76,241,.38), rgba(15,163,200,.5)); }
+  .io-bar .to::after { content: ""; position: absolute; right: -2px; top: -7px; width: 0; height: 0;
+    border-left: 14px solid rgba(15,163,200,.65); border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent; }
+
+  /* ⑥ 页脚 */
+  .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 206px; padding: 0 96px; }
+  .foot-line { height: 2px; background: linear-gradient(90deg, rgba(108,76,241,0), rgba(108,76,241,.32) 22%,
+    rgba(15,163,200,.32) 78%, rgba(15,163,200,0)); }
+  .foot-inner { position: relative; display: flex; align-items: center; justify-content: space-between; padding-top: 34px; }
+  .who .team { font-size: 44px; font-weight: 800; letter-spacing: 6px; color: #12143A; }
+  .who .names { margin-top: 10px; font-size: 30px; color: #454A7A; letter-spacing: 3px; }
+  .who .meta { margin-top: 8px; font-size: 22px; color: #858BB0; letter-spacing: 1px; }
+  .logo { position: absolute; left: 50%; transform: translateX(-50%); }
+  .deco-foot { position: absolute; left: 452px; top: 18px; width: 276px; opacity: .82;
+    mix-blend-mode: multiply; filter: contrast(1.3) saturate(1.1); }
+  .logo img { width: 372px; height: auto; display: block; }
+  .site { display: flex; align-items: center; gap: 20px; }
+  .site .qr { width: 104px; height: 104px; display: block; }
+  .site .txts { text-align: right; }
+  .site .url { font-size: 28px; font-weight: 700;
+    background: linear-gradient(90deg, #1B3E8F, #6C4CF1); -webkit-background-clip: text; background-clip: text;
+    color: transparent; }
+  .site .tip { margin-top: 6px; font-size: 20px; color: #858BB0; letter-spacing: 2px; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="dots"></div>
+  <div class="aura a1"></div>
+  <div class="aura a2"></div>
+  <div class="aura a3"></div>
+
+  <!-- ① 名区 -->
+  <h1 class="title">天窗<em>智巡</em></h1>
+  <div class="subtitle">低空交通协同运行管理系统</div>
+  <div class="hairline"></div>
+  <p class="lede">面向 319 城、492 条低空航线的气象风险研判与放行判定<br><b>同一帧数据、同一套判据、逐级可复核</b>，结论可回溯到观测帧与阈值出处</p>
+  <p class="policy">低空经济列入新兴支柱产业<i>·</i>民航法修订案 2026-07-01 施行<i>·</i>中国航展定于 12 月 7—13 日举办</p>
+  <img class="sketch" src="assets/ai/line-city.png" alt="低空走廊示意">
+
+  <!-- ② 数字条 -->
+  <div class="stats">
+    <div class="stat"><b>319</b><span>覆盖城市</span></div>
+    <div class="stat"><b>492</b><span>低空航线</span></div>
+    <div class="stat"><b>56</b><span>通航机场</span></div>
+    <div class="stat split"><b style="font-size:66px">0.9488</b><span>模型测试集 AUC</span></div>
+    <div class="stat"><b>0.1<small>%</small></b><span>处置代价占比</span></div>
+  </div>
+
+  <!-- ③ 主视觉 -->
+  <div class="frame hero"><img src="assets/shots/stage.png" alt="全国四级运行总览"></div>
+  <div class="note-hero">
+    <h4>全国四级运行总览</h4>
+    <div class="sub">全国 · 6 大区 · 30 省 · 319 市，只换切片</div>
+    <ul>
+      <li>同一帧驱动地图、台账与判定</li>
+      <li>每行标注<b>来源</b>：观测 / 派生 / 缺测</li>
+      <li>判据、几何、处置<b>三层解耦</b></li>
+      <li>模型对结论只能收紧，不能放宽</li>
+    </ul>
+    <div class="note-meta">
+      <div><span>覆盖</span><b>319 城 · 492 条</b></div>
+      <div><span>判据</span><b>MH/T 4016 / Annex 3</b></div>
+      <div><span>下钻时延</span><b>486 / 157 / 119 / 109 ms</b></div>
+    </div>
+    <div class="foot-note">底图为公开数据派生，航线为模拟排班。</div>
+  </div>
+
+  <!-- ④ 三组图文 -->
+  <div class="pair left p1">
+    <div class="frame g1"><img src="assets/shots/weather.png" alt="气象与模型"></div>
+    <div class="note"><span class="idx">01</span>
+      <h5>气象与模型</h5>
+      <p>319 城逐市低能见度概率：28 维特征、92 节点保序回归校准，测试集 <b>AUC 0.9488</b>、TS 0.2559、召回 0.9586。规则档位与概率档位取更严者，模型只收紧。</p>
+    </div>
+  </div>
+
+  <div class="pair right p2">
+    <div class="frame g2"><img src="assets/shots/descent.png" alt="推演与取证"></div>
+    <div class="note"><span class="idx">02</span>
+      <h5>推演与取证</h5>
+      <p>沈阳大雾 7760 班次反事实重放：关闭判据时 <b>2640 架次</b>飞入不可飞走廊，启用后为 <b>0</b>；改航 2848 架次、延误 8 班 320 min，代价占计划总时长 0.1%。</p>
+    </div>
+  </div>
+
+  <div class="pair left p3">
+    <div class="frame">
+      <img src="assets/hw/hw-3.jpg" alt="端侧推理终端：屏幕显示 p=0.4388 / CAUTION">
+    </div>
+    <div class="note"><span class="idx">03</span>
+      <h5>端侧离线复核</h5>
+      <p>断网或链路受限时，节点以同样的 28 维特征与阈值独立算一遍，输出同档位结论供核对；不接运行计划，无放行裁量权。已作单机验证，未进入机场部署。</p>
+    </div>
+  </div>
+
+  <!-- ⑤ 判定链路 -->
+  <svg class="deco-flow" viewBox="0 0 760 46" fill="none">
+    <defs>
+      <linearGradient id="df" x1="0" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#6C4CF1" stop-opacity="0"/>
+        <stop offset=".35" stop-color="#6C4CF1" stop-opacity=".72"/>
+        <stop offset="1" stop-color="#0FA3C8" stop-opacity=".78"/>
+      </linearGradient>
+    </defs>
+    <path d="M2 34 C 180 34, 260 8, 420 8 S 660 26, 758 26" stroke="url(#df)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M2 40 C 190 40, 270 18, 430 18 S 670 34, 758 34" stroke="url(#df)" stroke-width="1.8"
+          stroke-linecap="round" opacity=".55"/>
+    <circle cx="420" cy="8" r="4" fill="#6C4CF1" opacity=".55"/>
+    <circle cx="640" cy="22" r="3" fill="#0FA3C8" opacity=".6"/>
+    <circle cx="300" cy="20" r="2.6" fill="#1B3E8F" opacity=".4"/>
+  </svg>
+  <div class="sec-h flow-h"><h3>判定链路</h3><p>五段串联，逐段留痕</p></div>
+  <div class="steps">
+    <div class="step">
+      <div class="no">01</div>
+      <svg class="ico" viewBox="0 0 64 64" fill="none">
+        <circle cx="32" cy="32" r="22" stroke="#1B3E8F" stroke-width="2.6"/>
+        <circle cx="32" cy="32" r="10" stroke="#6C4CF1" stroke-width="2.6"/>
+        <circle cx="32" cy="32" r="3.2" fill="#0FA3C8"/>
+        <path d="M32 6v8M32 50v8M6 32h8M50 32h8" stroke="#1B3E8F" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <h4>数据汇聚</h4>
+      <p>实况、模式场、雷达同帧对齐，缺测留标</p>
+    </div>
+    <div class="step">
+      <div class="no">02</div>
+      <svg class="ico" viewBox="0 0 64 64" fill="none">
+        <path d="M32 8v12M14 20h36" stroke="#1B3E8F" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M14 20l-8 18a10 10 0 0 0 16 0z" stroke="#6C4CF1" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M50 20l8 18a10 10 0 0 1-16 0z" stroke="#0FA3C8" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M32 20v22a8 8 0 0 0 16 0" stroke="#1B3E8F" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <h4>双判据</h4>
+      <p>规则与概率取严，一路触发即降档</p>
+    </div>
+    <div class="step">
+      <div class="no">03</div>
+      <svg class="ico" viewBox="0 0 64 64" fill="none">
+        <rect x="8" y="10" width="48" height="9" rx="3" stroke="#1B3E8F" stroke-width="2.6"/>
+        <rect x="14" y="27" width="36" height="9" rx="3" stroke="#6C4CF1" stroke-width="2.6"/>
+        <rect x="20" y="44" width="24" height="9" rx="3" stroke="#0FA3C8" stroke-width="2.6"/>
+      </svg>
+      <h4>四级切片</h4>
+      <p>全国到大区、省、市，判据不重算</p>
+    </div>
+    <div class="step">
+      <div class="no">04</div>
+      <svg class="ico" viewBox="0 0 64 64" fill="none">
+        <path d="M20 52V14a4 4 0 0 1 4-4h24l-6 10 6 10H24" stroke="#1B3E8F" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M28 34l6 6 12-14" stroke="#0FA3C8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h4>判定输出</h4>
+      <p>直飞 · 绕行<br>改时隙 · 暂不放行</p>
+    </div>
+    <div class="step">
+      <div class="no">05</div>
+      <svg class="ico" viewBox="0 0 64 64" fill="none">
+        <path d="M46 18a22 22 0 1 0 6 16" stroke="#1B3E8F" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M46 8v12H34" stroke="#6C4CF1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M26 33l6 6 12-13" stroke="#0FA3C8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h4>处置闭环</h4>
+      <p>改航、时隙与判据行随班次归档</p>
+    </div>
+  </div>
+
+  <div class="io-bar">
+    <span class="label">输入</span>
+    <span class="txt">一帧对齐数据 + 一份班次申请</span>
+    <span class="to"></span>
+    <span class="txt">判定结论 + 判据行 + 来源标注</span>
+    <span class="label" style="color:#0FA3C8">输出</span>
+  </div>
+
+  <!-- ⑥ 页脚 -->
+  <footer class="foot">
+    <div class="foot-line"></div>
+    <div class="foot-inner">
+      <div class="who">
+        <div class="team">知之队</div>
+        <div class="names">马浩翔 · 陈泽铨</div>
+        <div class="meta">参赛编号 AIC-2026-41989115</div>
+      </div>
+      <img class="deco-foot" src="assets/ai/band.png" alt="">
+      <div class="logo"><img src="assets/logo-blue.png" alt="大连东软信息学院"></div>
+      <div class="site">
+        <img class="qr" src="assets/qr.png" alt="扫码访问">
+        <div class="txts">
+          <div class="url">tianchuang.shuanzi.site</div>
+          <div class="tip">扫码查看实时运行</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

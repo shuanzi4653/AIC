@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>三处可以当场核验的记录</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 效果</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>可核验</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>台账、日志、口径，三处读的是同一份数据；换一处看，结论不变。</Text>
+  </Box>
+
+  <img src='assets/s_ledger.jpg' style={{ position: 'absolute', left: 60, top: 186, width: 366, height: 214, objectFit: 'cover' }} />
+  <img src='assets/s_log.jpg' style={{ position: 'absolute', left: 456, top: 186, width: 366, height: 214, objectFit: 'cover' }} />
+  <img src='assets/s_caliber.jpg' style={{ position: 'absolute', left: 852, top: 186, width: 366, height: 214, objectFit: 'cover' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 412, width: 366 }}>
+    <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>调度台账</Text>
+    <Text style={{ fontSize: 14, color: '#4A5568', lineHeight: 1.6, marginTop: 4 }}>申请、计划、实际三个时刻，加上处置档与触发通路。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 456, top: 412, width: 366 }}>
+    <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>复盘回放</Text>
+    <Text style={{ fontSize: 14, color: '#4A5568', lineHeight: 1.6, marginTop: 4 }}>把指针拖回某一分钟，直接看那一刻的帧与当时的判定。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 852, top: 412, width: 366 }}>
+    <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>口径与出处</Text>
+    <Text style={{ fontSize: 14, color: '#4A5568', lineHeight: 1.6, marginTop: 4 }}>每个数值给出分子、分母与条文来源，可脱离系统复算。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 540, width: 1160, height: 62, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>三处指向同一批班次：台账里的这一行，日志里能找回它的回放，口径里能查到它每个数的出处。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 645, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 656, width: 800 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 656, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>21 / 24</Text>
+  </Box>
+</Slide>

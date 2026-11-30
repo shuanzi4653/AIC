@@ -1,0 +1,54 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>三处已知边界：σ 触顶、正样本稀薄、输入同源</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>05 · 边界与展望</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>局限</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>边界写出来比藏起来有用——它直接决定哪些结论我们不敢下。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 176, width: 1160, height: 382 }}>
+    <Table
+      style={{ width: '100%', height: '100%' }}
+      defaultTextStyle={{ fontSize: 16, color: '#1A2230', textAlign: 'left' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+      cells={[
+        [
+          { text: '边界', textStyle: { fontSize: 16, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '现象（实测）', textStyle: { fontSize: 16, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '影响', textStyle: { fontSize: 16, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '处置', textStyle: { fontSize: 16, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+        ],
+        [
+          { text: '① 插值不确定度触顶', textStyle: { fontSize: 16, bold: true } },
+          'σ 上限 0.15，1,685 个采样点触顶',
+          '站距远处的概率区间不可信',
+          '站距 > 250 km 的 11 条走廊降级为建议人工复核',
+        ],
+        [
+          { text: '② 低能见度正样本稀薄', textStyle: { fontSize: 16, bold: true } },
+          '能见度 < 1000 m 仅 202 条，占 0.77%',
+          'TS 0.2568，略低于持续性预报 0.2683',
+          '阈值保守、只加严不放宽；极端档不给"可飞"',
+        ],
+        [
+          { text: '③ 输入与标签同源', textStyle: { fontSize: 16, bold: true } },
+          'ml-v3 的输入与标签都取自 open-meteo 模式能见度',
+          '指标衡量的是"模式能见度的演变可不可预测"',
+          '结论限定在相对排序与增量，不外推为实测命中率',
+        ],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 580, width: 1160, height: 48, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>三条都可在<span style={{ fontWeight: 'bold' }}>模型文件与报告附录</span>中逐条核对；它们决定了哪些话我们不说。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>23 / 25</Text>
+  </Box>
+</Slide>

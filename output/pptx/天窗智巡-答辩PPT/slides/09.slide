@@ -1,0 +1,59 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>创新分四层：两层沿用，两层是本作</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 方法与技术路线</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>创新定位</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>先把"哪一层是自己的"划清楚，再说贡献在哪——否则任何一句"我们用了 AI"都无法被检验。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 176, width: 1160, height: 384 }}>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 96, borderTop: '1px solid #E5E7EB', borderBottom: '1px solid #E5E7EB', padding: '0 20px' }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', width: 110 }}>模型层</Text>
+      <Box style={{ width: 62, height: 26, background: '#EDEFF2', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 13, color: '#8B97A8', letterSpacing: 1 }}>沿用</Text>
+      </Box>
+      <Box style={{ flex: 1, marginLeft: 20 }}>
+        <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>低能见度用逻辑回归（28 维、24 项有效权重）；阵风与三站概率用梯度提升树（100 棵、26 维）。两者都是公开方法，<span style={{ fontWeight: 'bold', color: '#1A2230' }}>不作创新主张</span>。</Text>
+      </Box>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 96, borderBottom: '1px solid #E5E7EB', padding: '0 20px' }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', width: 110 }}>特征层</Text>
+      <Box style={{ width: 62, height: 26, background: '#1E4FA8', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 13, color: '#FFFFFF', letterSpacing: 1 }}>本作</Text>
+      </Box>
+      <Box style={{ flex: 1, marginLeft: 20 }}>
+        <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>露点差、3–6 h 演变量、风向正余弦编码、缺测标记位：把"从观测到低能见度的过渡过程"显式写成特征，而不是留给模型自己去找。</Text>
+      </Box>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 96, borderBottom: '1px solid #E5E7EB', padding: '0 20px' }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', width: 110 }}>系统层</Text>
+      <Box style={{ width: 62, height: 26, background: '#1E4FA8', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 13, color: '#FFFFFF', letterSpacing: 1 }}>本作</Text>
+      </Box>
+      <Box style={{ flex: 1, marginLeft: 20 }}>
+        <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>判据、绕飞几何、时刻窗贯通在同一界面，每步可回溯到原始报文与回波几何；同源内缩内核、单调融合、受约束期望损失都在这一层实现。</Text>
+      </Box>
+    </Box>
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 96, borderBottom: '1px solid #E5E7EB', padding: '0 20px' }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', width: 110 }}>应用层</Text>
+      <Box style={{ width: 62, height: 26, background: '#1E4FA8', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 13, color: '#FFFFFF', letterSpacing: 1 }}>本作</Text>
+      </Box>
+      <Box style={{ flex: 1, marginLeft: 20 }}>
+        <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>同一套判据同时回答"全国哪里不可飞"与"这一班为何如此判定"，四级切片口径不改——这决定了结论能否在评审席上当场复现。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 588, width: 1160, height: 48, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>主张集中在系统层与应用层，因为<span style={{ fontWeight: 'bold' }}>这两层的贡献能被消融实验单独验证</span>——关掉模型、关掉判据，差异都落在这两层。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>09 / 25</Text>
+  </Box>
+</Slide>

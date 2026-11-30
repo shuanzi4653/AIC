@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>模型在界面上的位置</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 做法</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>气象监测</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>不是藏在后台的分数：在飞实况、模型卡、机场净空，三块并在同一屏上。</Text>
+  </Box>
+
+  <img src='assets/s_weather.jpg' style={{ position: 'absolute', left: 60, top: 172, width: 720, height: 420, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 598, width: 720 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>上部为在飞实况与逐班判据，下部为低能见度模型卡（AUC 0.9488 · Brier 0.1201 · 基率 6.58%）与机场限制区</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 812, top: 168, width: 408 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>在飞实况</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.6, marginTop: 6 }}>每一架在飞班次带着当前档位：可飞、谨慎或不可飞，档位后面是触发它的那条判据。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 812, top: 290, width: 408 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>模型卡</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.6, marginTop: 6 }}>页面下部的模型卡直接写出 AUC 0.9488、Brier 0.1201 与基率 6.58%：前者是排序能力，后者是样本里真实发生的比例，两个数不能混着说。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 812, top: 424, width: 408 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>机场净空</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.6, marginTop: 6 }}>56 个机场的净空面与限制区同屏，气象风险与空域风险在这里第一次并列显示。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 812, top: 534, width: 408, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 812, top: 552, width: 408 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8', lineHeight: 1.7 }}>把模型放在业务屏上，而不是放在报告里，是为了让它随时被质疑。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 645, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 656, width: 800 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 656, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>15 / 24</Text>
+  </Box>
+</Slide>

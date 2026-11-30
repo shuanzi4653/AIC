@@ -1,0 +1,82 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>五段链路：观测 → 概率 → 判据 → 几何 → 处置</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 方法与技术路线</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>技术路线</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>每段只读上一段的结构化输出，任何一段都可以单独替换与单独复核。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 176, width: 1160, height: 1, background: '#D6DCE5' }} />
+  {[166, 401, 636, 871, 1106].map((x, i) => (
+    <Box key={i} style={{ position: 'absolute', left: x, top: 172, width: 9, height: 9, borderRadius: 5, background: '#1E4FA8' }} />
+  ))}
+
+  <Box style={{ position: 'absolute', left: 60, top: 194, width: 1160, height: 240, display: 'flex', flexDirection: 'row', gap: 16 }}>
+    <Box style={{ width: 219, height: 240, border: '1px solid #E5E7EB', borderTop: '3px solid #1E4FA8', padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.2 }}>01</Text>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>观测同化</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>METAR / ISD 实测；open-meteo 逐市 319 城；雷达瓦片按陆地掩膜裁剪</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.45 }}>输出：逐市要素帧</Text>
+    </Box>
+    <Box style={{ width: 219, height: 240, border: '1px solid #E5E7EB', borderTop: '3px solid #1E4FA8', padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.2 }}>02</Text>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>概率推断</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>ml-v3 全国逐城；ml-v2 三站 GBDT 100 棵；保序校准后输出</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.45 }}>输出：低能见度概率</Text>
+    </Box>
+    <Box style={{ width: 219, height: 240, border: '1px solid #E5E7EB', borderTop: '3px solid #1E4FA8', padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.2 }}>03</Text>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>阈值判据</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>能见度 3000 m、阵风 10 m/s、回波 45 dBZ，硬阈值来自民航判据</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.45 }}>输出：走廊档位</Text>
+    </Box>
+    <Box style={{ width: 219, height: 240, border: '1px solid #E5E7EB', borderTop: '3px solid #1E4FA8', padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.2 }}>04</Text>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>绕飞几何</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>外场内缩 9 km 生成内核；最差外角 104.87° → 39.21°，跨帧泄漏 0/945</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.45 }}>输出：绕飞航路与航程</Text>
+    </Box>
+    <Box style={{ width: 219, height: 240, border: '1px solid #E5E7EB', borderTop: '3px solid #1E4FA8', padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.2 }}>05</Text>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>班次处置</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>改时隙 → 改航 → 停飞，顺序固定；单调融合后取更严者</Text>
+      </Box>
+      <Text style={{ fontSize: 13, color: '#8B97A8', lineHeight: 1.45 }}>输出：班次动作 + 判据</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 448, width: 1160, height: 108, background: '#F7F9FC', border: '1px solid #E5E7EB', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+    <Box style={{ flex: 1, paddingRight: 20 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 'bold' }}>判据不外造。</span>阈值取民航通行标准，界面上直接标出出处，可逐条核对。</Text>
+    </Box>
+    <Box style={{ width: 1, height: 56, background: '#D6DCE5' }} />
+    <Box style={{ flex: 1, paddingLeft: 20, paddingRight: 20 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 'bold' }}>模型只加严不放宽。</span>规则放行、模型判险时停飞；规则判停时模型不参与推翻。</Text>
+    </Box>
+    <Box style={{ width: 1, height: 56, background: '#D6DCE5' }} />
+    <Box style={{ flex: 1, paddingLeft: 20 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ fontWeight: 'bold' }}>顺序固定。</span>先改时隙，再改航绕飞，两者都不可行才停止放行。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 580, width: 1160, height: 48, background: '#E8EFF8', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>三段可被单独检验：<span style={{ fontWeight: 'bold' }}>概率能单独调、判据能单独关、几何能单独叠</span>，消融实验因此成立。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>08 / 25</Text>
+  </Box>
+</Slide>

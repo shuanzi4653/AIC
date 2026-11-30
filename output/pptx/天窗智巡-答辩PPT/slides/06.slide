@@ -1,0 +1,64 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>需求落到五个可考核的数</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>01 · 问题与需求</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 150 }}>需求拆解</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>四级用同一套判据切片；能不能算达标，不看形容词，看下面这五个数。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 180, width: 410, height: 370 }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 410, height: 24 }}>
+      <Text style={{ fontSize: 14, color: '#8B97A8' }}>作用域：全国 → 大区 → 省 → 市</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 11, top: 40, width: 1, height: 268, background: '#D6DCE5' }} />
+    {[
+      { y: 40, name: '全国', desc: '30 省 · 319 市 · 492 条航线' },
+      { y: 108, name: '大区', desc: '6 个，判据与全国同源' },
+      { y: 176, name: '省', desc: '30 个，下辖地市' },
+      { y: 244, name: '市', desc: '319 个，相邻航线' },
+    ].map((r, i) => (
+      <Box key={i} style={{ position: 'absolute', left: 0, top: r.y, width: 410, height: 60 }}>
+        <Box style={{ position: 'absolute', left: 6, top: 10, width: 11, height: 11, borderRadius: 6, background: i === 0 ? '#1E4FA8' : '#FFFFFF', border: '1px solid #1E4FA8' }} />
+        <Box style={{ position: 'absolute', left: 34, top: 0, width: 370, display: 'flex', flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>{r.name}</Text>
+          <Text style={{ fontSize: 15, color: '#8B97A8' }}>{r.desc}</Text>
+        </Box>
+      </Box>
+    ))}
+    <Box style={{ position: 'absolute', left: 0, top: 322, width: 400, height: 40, paddingLeft: 34 }}>
+      <Text style={{ fontSize: 13, color: '#4A5568', lineHeight: 1.5 }}>逐级切片，判据、阈值与口径不改。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 520, top: 180, width: 700, height: 370 }}>
+    <Table
+      style={{ width: '100%', height: '100%' }}
+      defaultTextStyle={{ fontSize: 16, color: '#1A2230', textAlign: 'left' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+      cells={[
+        [
+          { text: '指标', textStyle: { fontSize: 16, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '目标', textStyle: { fontSize: 16, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          { text: '实测', textStyle: { fontSize: 16, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+        ],
+        ['四级下钻响应', '≤ 1 s', { text: '486 / 157 / 119 / 109 ms', textStyle: { fontSize: 16, bold: true, color: '#1E4FA8' } }],
+        ['城市覆盖', '≥ 300 市', { text: '319 市，56 个机场', textStyle: { fontSize: 16, bold: true, color: '#1E4FA8' } }],
+        ['决策可追溯', '100%', '每班附模型版本、观测帧、阈值'],
+        ['结果可复现', '逐字节一致', '快照 + 指纹 + 通道三重一致'],
+        ['处置代价', '< 1%', '2848 改航 · 320 min · 0.1%'],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 586, width: 1160, height: 48, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>五项里四项已达标；<span style={{ fontWeight: 'bold' }}>唯一没解决的是观测密度</span>——它受制于公开数据源，也是第五章第一节列出的第一条边界。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>06 / 25</Text>
+  </Box>
+</Slide>

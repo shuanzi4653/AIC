@@ -1,0 +1,69 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>校准之后，阈值才成为一个可以回答的数</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 方法与技术路线</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>可靠性</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>原始输出 0.30 对应的实测频率只有 3.1%；若把停飞阈值直接压在原输出上，等于把门关早了十倍。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 190, width: 660, height: 350 }}>
+    <Chart
+      style={{ width: 660, height: 350 }}
+      chartType='lineChart'
+      title='原始输出档 → 实测频率（测试集 2025 年起，按时间外推）'
+      titleColor='#1A2230'
+      showLegend={true}
+      showDataLabels={false}
+      legendColor='#4A5568'
+      axisColor='#8B97A8'
+      colors={['#9FB3C4', '#1E4FA8']}
+      background='#FFFFFF'
+      data={[
+        ['原始输出档', '理想校准（对角线）', '保序校准后'],
+        ['0.05', 0.05, 0.0008],
+        ['0.10', 0.10, 0.0066],
+        ['0.15', 0.15, 0.0139],
+        ['0.20', 0.20, 0.0214],
+        ['0.25', 0.25, 0.0314],
+        ['0.30', 0.30, 0.0314],
+        ['0.40', 0.40, 0.073],
+        ['0.50', 0.50, 0.0731],
+        ['0.60', 0.60, 0.1469],
+        ['0.70', 0.70, 0.1838],
+        ['0.80', 0.80, 0.2959],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 190, width: 460, height: 350, display: 'flex', flexDirection: 'column' }}>
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.6 }}>现象</Text>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>树模型输出系统性偏高</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>训练按对数损失，样本不平衡（基率 6.6%）时，梯度提升给出的分数高于真实频率。</Text>
+    </Box>
+    <Box style={{ height: 1, background: '#E5E7EB', margin: '10px 0' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.6 }}>做法</Text>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>保序回归只改幅度、不改排序</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>单调映射，AUC 不变；变的是每个分数的含义——0.30 从此可以读成"三十分之一"。</Text>
+    </Box>
+    <Box style={{ height: 1, background: '#E5E7EB', margin: '10px 0' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.6 }}>落点</Text>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>阈值作用在校准后的概率上</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>停飞 0.25、谨慎 0.15，与后端常量同源；界面不另存副本。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 578, width: 1160, height: 52, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>校准不提高 AUC——它让 0.30 这个数<span style={{ fontWeight: 'bold' }}>能被解释</span>，也就能被追问。这是"可复核"从口号变成属性的地方。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>11 / 25</Text>
+  </Box>
+</Slide>

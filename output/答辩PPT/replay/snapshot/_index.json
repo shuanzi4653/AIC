@@ -1,0 +1,146 @@
+{
+ "ceb9dd8377f202ae": {
+  "path": "/traffic/v2/nation",
+  "query": {
+   "level": "nation",
+   "minute": 120
+  },
+  "note": "全国态势主载荷",
+  "bytes": 626457,
+  "ms": 31
+ },
+ "96bb4f624e8b7fd2": {
+  "path": "/traffic/v2/nation/flights",
+  "query": {
+   "level": "nation",
+   "minute": 120
+  },
+  "note": "全国班次（时间轴）",
+  "bytes": 148816,
+  "ms": 70
+ },
+ "cb9c67f1728a5bbb": {
+  "path": "/traffic/v2/nation/journal",
+  "query": {
+   "minute": 120,
+   "lookback": 40,
+   "level": "nation"
+  },
+  "note": "全国运行日志",
+  "bytes": 26476,
+  "ms": 60
+ },
+ "b70594c9a37b1f57": {
+  "path": "/traffic/v2/nation/zones",
+  "query": {
+   "policy": "APPROVAL_REQUIRED"
+  },
+  "note": "净空与限制区",
+  "bytes": 237086,
+  "ms": 63
+ },
+ "39b4612e6a9a1ca6": {
+  "path": "/traffic/v2/nation",
+  "query": {
+   "level": "region",
+   "id": "east",
+   "minute": 120
+  },
+  "note": "大区·华东 主载荷",
+  "bytes": 215344,
+  "ms": 69
+ },
+ "3bbeae2fab38a982": {
+  "path": "/traffic/v2/nation/flights",
+  "query": {
+   "level": "region",
+   "id": "east",
+   "minute": 120
+  },
+  "note": "大区·华东 班次",
+  "bytes": 32474,
+  "ms": 49
+ },
+ "9232ba5920cbd5aa": {
+  "path": "/traffic/v2/nation",
+  "query": {
+   "level": "region",
+   "id": "southwest",
+   "minute": 120
+  },
+  "note": "大区·西南 主载荷",
+  "bytes": 159594,
+  "ms": 55
+ },
+ "6a6f135ab3610a34": {
+  "path": "/traffic/v2/nation/flights",
+  "query": {
+   "level": "region",
+   "id": "southwest",
+   "minute": 120
+  },
+  "note": "大区·西南 班次",
+  "bytes": 25006,
+  "ms": 51
+ },
+ "1fc3612f7ccd3708": {
+  "path": "/traffic/v2/nation/evidence",
+  "query": {
+   "flight": "NC-0211#0",
+   "minute": 120
+  },
+  "note": "NC-0211#0 取证链",
+  "bytes": 4516,
+  "ms": 33
+ },
+ "c20743984411e18e": {
+  "path": "/traffic/v2/nation/explain",
+  "query": {
+   "flight": "NC-0211#0",
+   "minute": 120
+  },
+  "note": "NC-0211#0 一句解读",
+  "bytes": 1154,
+  "ms": 1612
+ },
+ "5191c6de0e2c361d": {
+  "path": "/traffic/v2/nation/evidence",
+  "query": {
+   "flight": "NC-0038#0",
+   "minute": 120
+  },
+  "note": "NC-0038#0 取证链",
+  "bytes": 4607,
+  "ms": 81
+ },
+ "dd786a34734aab21": {
+  "path": "/traffic/v2/nation/explain",
+  "query": {
+   "flight": "NC-0038#0",
+   "minute": 120
+  },
+  "note": "NC-0038#0 一句解读",
+  "bytes": 1178,
+  "ms": 2654
+ },
+ "de2eaa8dfabb58b5": {
+  "path": "/traffic/v2/nation/evidence",
+  "query": {
+   "flight": "NC-0169#0",
+   "minute": 120
+  },
+  "note": "NC-0169#0 取证链",
+  "bytes": 392,
+  "ms": 55
+ },
+ "473f8bb6e7aa640b": {
+  "path": "/traffic/v2/nation/explain",
+  "query": {
+   "flight": "NC-0169#0",
+   "minute": 120
+  },
+  "note": "NC-0169#0 一句解读",
+  "bytes": 160,
+  "ms": 60
+ }
+}

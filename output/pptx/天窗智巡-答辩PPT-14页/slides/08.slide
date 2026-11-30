@@ -1,0 +1,39 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>八段链路，每段都能展开</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 效果</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>推演页</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>选中一个班次，从观测到台账的八段并排展开，每一段都带自己的图与数据表。</Text>
+  </Box>
+
+  <img src='assets/s_deduce.jpg' style={{ position: 'absolute', left: 60, top: 172, width: 760, height: 443, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 622, width: 760 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>NC-0150 盐城—南通，选中后地图定位到该走廊，下方八段逐段可折叠</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 858, top: 166, width: 362 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1 }}>八段</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 858, top: 192, width: 362, height: 330 }}>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 2.0 }}>① 观测同化　② 阈值判据</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 2.0 }}>③ 概率与裁决　④ 反事实</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 2.0 }}>⑤ 期望损失　⑥ 结论</Text>
+    <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 2.0 }}>⑦ 网络层对照　⑧ 分歧台账</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 858, top: 396, width: 362, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 858, top: 414, width: 362 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8', lineHeight: 1.7 }}>折叠时每段只留一行关键值，展开才给图表——现场追问哪一段，就展开哪一段。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 645, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 656, width: 800 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 656, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>8 / 14</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,176 @@
+/* 天窗智巡 · 全局基础样式
+ *
+ * 0.9.27 起，本文件只保留四组**真正全局**的规则：元素重置、舞台根尺寸、
+ * 正文字体、滚动条。原先 V2 大屏的整套类样式已被移除。
+ *
+ * 为什么可以删：主入口 index.html → main.js → App.vue 只挂
+ * <TrafficWorkbench/>（2026-10-14 之前还挂过一个 <LoginOverlay/>，随登录门一
+ * 起拆掉了）；这一个（以及它下面
+ * HomeStage / CityTrafficMap / OperationsConsole / FlightStrip /
+ * WeatherSourceSwitch / DispatchBoard / ScrollList）的美术**全部在自己的
+ * <style scoped> 里**，用的也是自己的前缀（hs- / traffic- / city-map- /
+ * k- / db- / sl- …）。全局表里那 58 个类选择器（.stage .panel .btn
+ * .alert-flash .wx-item .push-* .chat-* .msg .sfi-* .track-* .lv …）随旧
+ * ECharts 仪表盘一起作废，属于「样式留在了全局、组件已删除」的残留。
+ *
+ * 判据不是肉眼看的：`.run/_cssaudit2.py` 只在 **class 绑定上下文**
+ * （class="…" / :class="…" / classList.*('…')）里查找引用，因此不会被
+ * `panelEl` 这样的标识符误判成"用到了 .panel"。实测 style.css 58 个类
+ * 选择器里被活代码真正当 class 引用的为 0 —— 唯一出现的 active/num/warn
+ * 三个词都来自各组件自己的 scoped 类。删除时以 vite build + 实机渲染复核。
+ *
+ * 另：这次收敛同时清掉了残留的**砖红/玫红状态色**（.btn.danger、
+ * .action-error、.push-FAILED、.alert-flash、.wx-item.ban），它们是
+ * 0.9.27「状态色统一为暖橙系」里最后一批没走到的字面量 —— 由删除而非
+ * 改色解决，比改一份永不渲染的规则更干净。
+ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #app { width: 100%; height: 100%; background: #050b16; overflow: hidden; }
+/* 字体栈（0.11.4 · W-27）。
+ *
+ * 原来只有 `"Microsoft YaHei", "PingFang SC", sans-serif`：拉丁字母与数字也走雅黑，
+ * 而雅黑的西文字形偏窄、字重偏轻，中文 12px 与半角 9px 混排时视觉重量突变 ——
+ * 观感就是"字很奇怪、大小也很奇怪"。
+ *
+ * 现在让**拉丁与数字走系统 UI 字体**（Segoe UI / SF / Roboto），中文仍由雅黑/
+ * 苹方/思源承担。这是 Windows 与 macOS 上都稳的组合，且不引入任何网络字体
+ * （离线演示时不会因为字体拉不到而闪一次宋体）。
+ *
+ * `font-optical-sizing`/`text-rendering` 只影响观感、不影响布局，安全。
+ */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei",
+               "PingFang SC", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+  color: #cfe3ff;
+  font-size: 14px;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(64, 140, 230, 0.35); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(64, 140, 230, 0.6); }
+
+/* =============================================================================
+ * 0.11.1（Beta）· 设计令牌（手册 §4）
+ * =============================================================================
+ *
+ * 令牌先落地在 :root，**新写的组件只允许用令牌**，老组件的字面量按"改到哪、
+ * 换到哪"逐步收敛。不做一次性全站替换的理由：那会把 4 000 行 scoped CSS 里
+ * 每一处颜色都变成一次回归风险，而判据（构建、测试）对"颜色变了"完全沉默。
+ *
+ * 三条硬规则（写进令牌，不是写进文档）：
+ *   ① 红色只表达"不可飞/禁飞"，一屏最多 3 处；
+ *   ② 颜色必须配文字（色 + 字双编码，投影色偏与色弱都要兜住）；
+ *   ③ 正文 14px、辅助 12px，禁止 <12（7–9px 在投影仪上等于看不见）。
+ */
+:root {
+  --alc-bg-0: #0b1220;
+  --alc-bg-1: #111a2b;
+  --alc-bg-2: #16223a;
+  --alc-line: rgba(255, 255, 255, .08);
+  --alc-text: #dce6f5;
+  --alc-text-dim: #93a4bc;
+  --alc-text-mute: #8a99ad;
+
+  --alc-danger: #ff4d4f;
+  --alc-watch: #faad14;
+  --alc-ok: #52c41a;
+  --alc-info: #4c8dff;
+  --alc-neutral: #8a99ad;
+
+  --alc-fs-aux: 12px;
+  --alc-fs-body: 14px;
+  --alc-fs-title: 18px;
+  --alc-fs-page: 24px;
+  --alc-fs-hero: 44px;
+
+  --alc-space-card: 16px 20px;
+  --alc-space-gap: 12px;
+  --alc-space-block: 24px;
+  --alc-radius: 6px;
+
+  --alc-ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+/* ---- 投影模式（快捷键 P）---------------------------------------------------
+ *
+ * 答辩现场 90% 是投影 + 明亮会议室，深色低对比界面会糊成一片。
+ * 这里做三件事，都**不重写主题**：
+ *   ① 整体提亮 18%、对比 +6%（一条 filter，不改任何组件的 scoped CSS）；
+ *   ② 正文行高与字重微调，让 3 米外能认出主谓宾；
+ *   ③ 隐藏工程字段（`[data-engineering]`）：快照号、指纹、内网地址、版本号。
+ * 地图底图**不切亮色** —— 中途换底图会突变，反而更刺眼。
+ */
+html[data-projection="on"] {
+  filter: brightness(1.18) contrast(1.06);
+  /* 手册 §4.5「字号整体 +2 px」。**改令牌而不是缩放页面**：
+     缩放会把固定 1080 高的舞台连同地图一起放大、必然裁边；改令牌只让
+     "按令牌排版的部分"变大，几何与轨道预算一个像素都不动。
+     代价是：仍在写 px 字面量的老规则不会跟着涨 —— 所以 0.11.2 把 7–11 px
+     全部抬到了 12 px，并加了一条判据（tests/visualTokens.test.mjs）钉住下限。 */
+  --alc-fs-aux: 14px;
+  --alc-fs-body: 16px;
+  --alc-fs-title: 20px;
+  --alc-fs-page: 26px;
+  --alc-fs-hero: 52px;
+}
+html[data-projection="on"] [data-engineering] { display: none !important; }
+html[data-projection="on"] body { letter-spacing: .2px; }
+
+/* ── 0.11.4（W-22a）投影模式的**字号下限** ────────────────────────────────
+ *
+ * 上面那组 `--alc-fs-*` 令牌只被 2 处引用，而全站 9/10/11px 的硬编码有 81 处。
+ * 于是"投影"实际只等于"隐藏工程字段"——实测投影档最小字号仍是 9px、最大 15px，
+ * 而投影仪后排的可读下限是 18–20px。改 81 处字面量是三天活，且改完还会再长出来。
+ *
+ * 这里改用一条**上限受控的下限规则**：`clamp(16px, 1em, 18px)`
+ *   · 父级 12px 的标签 → 抬到 16px（可读）
+ *   · 父级 20px 的标题内的正文 → 收到 18px（不会被大字标题带着爆炸）
+ *   · 已经 ≥18px 的标题 → 保持（`<h*>` 另给 20px 下限）
+ * `1em` 在 `font-size` 里取的是**父元素**字号，所以逐层收敛、不会递归放大。
+ * 用 `!important` 是因为要越过 81 处 scoped 规则的 `(0,2,0)` 特异性 ——
+ * 这一条的全部目的就是"比它们都优先"。
+ *
+ * 代价说清楚：投影档下 `<small>` 与正文将一样大，层次感变弱。这是投影的取舍
+ * （3 米外先要读得清，再谈排版）；退出投影即恢复。
+ */
+html[data-projection="on"] :where(p, span, small, em, i, li, dd, dt, td, th,
+  label, button, summary, textarea, input, a, time, code) {
+  font-size: clamp(16px, 1em, 18px) !important;
+}
+html[data-projection="on"] :where(h1, h2, h3, h4, h5, h6, b, strong) {
+  font-size: clamp(20px, 1em, 40px) !important;
+}
+
+/* 0.11.5（W-29）：上面那两条漏了 **SVG 文本**。
+ * `<text font-size="9">起点 / 地面</text>` 这类是 SVG 元素，不在 HTML 标签选择器里，
+ * 于是投影档最小字号卡在 9px（实测 46 → 1 个 <12px 节点，剩下那 1 个就是它）。
+ * SVG 的 `font-size` 同样接受 CSS 与 `clamp()`，`1em` 取父级字号，行为一致。
+ */
+html[data-projection="on"] svg text {
+  font-size: clamp(16px, 1em, 18px) !important;
+}
+
+/* 全站最小字号兜底：辅助文字统一抬到 12px。只作用于**新组件**用的类，
+ * 老组件的 7–9px 字面量在 §6 的文案清理里逐块替换，不在这里一刀切 ——
+ * 一刀切会把固定 1080 高的舞台撑破（高度类错误不会让测试变红）。 */
+.alc-aux { font-size: var(--alc-fs-aux); color: var(--alc-text-dim); }
+.alc-body { font-size: var(--alc-fs-body); color: var(--alc-text); line-height: 1.5; }
+.alc-num { font-variant-numeric: tabular-nums; }
+
+/* 回放模式的"本页口径边界"提示（0.11.4 / W-14d）。全局一条，因为台账页头
+ * 与气象监测页头分属两个组件，各写一份迟早会漏改一处。
+ * 视觉上刻意**不像警告**：它是口径说明，不是故障提示；用中性的虚线边框，
+ * 与"气象通道中断"那种红条区分开。 */
+.case-scope-hint {
+  margin-left: 10px;
+  padding: 1px 8px;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--alc-text-dim);
+  border: 1px dashed rgba(194, 65, 12, .45);
+  border-radius: 4px;
+  vertical-align: 2px;
+}

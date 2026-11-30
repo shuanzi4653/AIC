@@ -1,0 +1,94 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>两个机场之间的两百公里，没有观测</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>01 · 问题</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>空间形态</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>机场气象管本场约十公里，行政区预报给九公里网格；航路中段这一截，只能用两端的值去推。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 200, width: 660, height: 250 }}>
+    <svg width={660} height={250} viewBox='0 0 660 250'>
+      <line x1='60' y1='110' x2='600' y2='110' stroke='#B7C2D0' strokeWidth='2' />
+      <line x1='156' y1='110' x2='504' y2='110' stroke='#D9534F' strokeWidth='2.4' strokeDasharray='7 6' />
+
+      <circle cx='110' cy='110' r='40' fill='#3D7BD9' opacity='0.10' />
+      <circle cx='110' cy='110' r='40' fill='none' stroke='#3D7BD9' strokeWidth='1.2' strokeDasharray='3 4' />
+      <circle cx='110' cy='110' r='5' fill='#1E4FA8' />
+      <circle cx='550' cy='110' r='40' fill='#3D7BD9' opacity='0.10' />
+      <circle cx='550' cy='110' r='40' fill='none' stroke='#3D7BD9' strokeWidth='1.2' strokeDasharray='3 4' />
+      <circle cx='550' cy='110' r='5' fill='#1E4FA8' />
+
+      <line x1='156' y1='158' x2='504' y2='158' stroke='#D6DCE5' strokeWidth='1' />
+      <g stroke='#3D7BD9' strokeWidth='1' opacity='0.6'>
+        {Array.from({ length: 21 }, (_, i) => {
+          const x = 156 + i * 17.4
+          const h = (i % 5 === 0) ? 10 : 6
+          return <line key={i} x1={x} y1={158} x2={x} y2={158 + h} />
+        })}
+      </g>
+
+      <line x1='156' y1='84' x2='156' y2='104' stroke='#D9534F' strokeWidth='1.2' />
+      <line x1='504' y1='84' x2='504' y2='104' stroke='#D9534F' strokeWidth='1.2' />
+      <line x1='156' y1='84' x2='504' y2='84' stroke='#D9534F' strokeWidth='1.2' />
+    </svg>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 78, top: 366, width: 80 }}>
+    <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>沈阳</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 78, top: 388, width: 120 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>本场约 10 km</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 518, top: 366, width: 80 }}>
+    <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>长春</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 518, top: 388, width: 120 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>本场约 10 km</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 210, top: 246, width: 240, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#D9534F' }}>中段 100–300 km，无实测</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 156, top: 416, width: 348, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>每 5 km 一个采样点，共 20 个</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 200, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 214, width: 460 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1 }}>空间上断</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 238, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>319 个城市点平均每点代表约 3 万 km²，航路中段只能插值。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 318, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 332, width: 460 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1 }}>时间上断</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 356, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>未来六小时没有逐时外推，排班时看不到天气会怎么走。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 436, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 450, width: 460 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1 }}>结论上断</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 474, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>从要素值到「放不放行」之间，没有一条可以复算的判据。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 560, width: 1160, height: 62, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>缺的不是预报，是「这一班、这一刻、这一条走廊」的判定。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>4 / 24</Text>
+  </Box>
+</Slide>

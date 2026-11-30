@@ -1,0 +1,28 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>判据长什么样</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 做法</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>判据</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>一条判据一行：阈值、实测、结论。条形的长度就是离阈值还剩多少余量。</Text>
+  </Box>
+
+  <img src='assets/s_criteria.jpg' style={{ position: 'absolute', left: 60, top: 176, width: 1160, height: 369, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 552, width: 1160 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>推演第 2 段：端点能见度 2.9 km（阈 5 km，不通过）、端点风速 0.7 m/s（阈 12 m/s，通过）、航路穿强回波 7.7 km（阈 0，不通过）、运行风险概率 0.63（阈 0.75，通过）</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 580, width: 1160, height: 54, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>四个阈值只在后端定义一次，界面与判据读同一个常量——改一处，全链路同时变。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 645, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 656, width: 800 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 656, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>6 / 14</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,56 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>三类现成手段，各缺一环</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>01 · 问题</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>能力边界</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>三种都能报天气，都不能说「这一班怎么办」。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 190, width: 1160, height: 44, display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 16px', background: '#F7F9FC' }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8', width: 250 }}>手段</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8', width: 260 }}>管多大范围</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8', width: 320 }}>给出什么</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>缺哪一环</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 234, width: 1160, height: 1, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 250, width: 1160, height: 76, display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 16px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 250 }}>机场终端预报</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', width: 260 }}>本场周边约 10 km</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', width: 320 }}>起降端能否落地</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>不描述航路中段</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 326, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 342, width: 1160, height: 76, display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 16px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 250 }}>行政区网格预报</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', width: 260 }}>9 km 网格，按区县</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', width: 320 }}>区域平均要素值</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>落不到航线与班次</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 418, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 434, width: 1160, height: 76, display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 16px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 250 }}>通用签派规则</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', width: 260 }}>全国统一阈值</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', width: 320 }}>能不能飞的判据</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568' }}>没有走廊几何与概率</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 510, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 526, width: 1160, height: 76, display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 16px', borderLeft: '3px solid #1E4FA8', background: '#FAFCFF' }}>
+    <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1E4FA8', width: 250 }}>本系统</Text>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 260 }}>走廊全长，逐 5 km</Text>
+    <Text style={{ fontSize: 17, color: '#1A2230', width: 320 }}>概率、判据、几何、处置</Text>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>每步附来源，可复算</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 602, width: 1160, height: 1, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 620, width: 1160 }}>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>四行不是并列关系：前三行是输入，第四行要把它们接到班次上。</Text>
+  </Box>
+</Slide>

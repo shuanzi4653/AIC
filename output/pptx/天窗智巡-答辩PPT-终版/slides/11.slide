@@ -1,0 +1,79 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>模型说 0.3，实际只有 3%</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>02 · 做法</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>第二段</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>模型输出的数不是概率，是被高估的分数。校准之后，0.25 才真的对应四分之一的概率。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 180, width: 680, height: 340 }}>
+    <svg width={680} height={340} viewBox='0 0 680 340'>
+      <line x1='70' y1='40' x2='70' y2='270' stroke='#B7C2D0' strokeWidth='1' />
+      <line x1='70' y1='270' x2='660' y2='270' stroke='#B7C2D0' strokeWidth='1' />
+
+      <line x1='70' y1='270' x2='600' y2='40' stroke='#B7C2D0' strokeWidth='1.4' strokeDasharray='5 5' />
+
+      <polyline points='124,264 232,257 394,208 502,146 600,94'
+        fill='none' stroke='#1E4FA8' strokeWidth='2.8' strokeLinejoin='round' />
+      <g fill='#1E4FA8'>
+        <circle cx='124' cy='264' r='4.5' /><circle cx='232' cy='257' r='5' />
+        <circle cx='394' cy='208' r='5' /><circle cx='502' cy='146' r='5' />
+      </g>
+
+      <g stroke='#E5E7EB' strokeWidth='1'>
+        <line x1='232' y1='257' x2='232' y2='270' /><line x1='394' y1='208' x2='394' y2='270' />
+        <line x1='502' y1='146' x2='502' y2='270' />
+      </g>
+    </svg>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 236, top: 442, width: 100 }}>
+    <Text style={{ fontSize: 13, color: '#4A5568' }}>0.3</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 462, top: 392, width: 120 }}>
+    <Text style={{ fontSize: 13, color: '#4A5568' }}>原始 0.6</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 494, top: 248, width: 190 }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>虚线：完全准确</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 452, top: 202, width: 190 }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8' }}>实线：校准后</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 180, width: 460 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>三个真实的对应关系</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 208, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.75 }}>模型给 0.30，实测发生 3.1%；给 0.60，实测 14.7%；给 0.80，实测 29.6%。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 300, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 314, width: 460 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>怎么校准</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 338, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.75 }}>用一段不参与训练的历史样本，把分数换算成真实频率；只调幅度，不改排序。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 760, top: 430, width: 460, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 760, top: 444, width: 460 }}>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>为什么重要</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 760, top: 468, width: 460 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.75 }}>判据是拿概率当阈值用的。分数虚高，就等于阈值被悄悄调松。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 540, width: 1160, height: 62, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>校准不提高排序能力，只让数字回到它该有的量级——这一步不做，后面的阈值都没有意义。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>12 / 24</Text>
+  </Box>
+</Slide>

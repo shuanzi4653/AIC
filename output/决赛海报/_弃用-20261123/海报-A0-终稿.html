@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>天窗智巡 · 总决赛海报 v6</title>
+<style>
+  /* A0 竖版（1 : 1.414），画布 1400×1980。
+     版式：交错排布 —— 文左图右 / 图左文右 / 三图一行，避免图文各占半边而显得板结。
+     原则：一段一句话，一图一行注；一屏最多三张图。 */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1400px; height: 1980px; }
+  body { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; color: #12171c; background: #fff; -webkit-font-smoothing: antialiased; }
+  :root { --ink: #12171c; --muted: #5d6b78; --hair: #d9dee3; --accent: #0d5c6b; }
+  .poster { width: 1400px; height: 1980px; display: flex; flex-direction: column; background: #fdfdfb; }
+
+  .official-top { height: 100px; flex: 0 0 100px; padding: 0 40px; background: linear-gradient(100deg,#3d2a86,#5b3fb5 55%,#7a5fd0); color: #fff; display: flex; align-items: center; gap: 18px; }
+  .official-top .logo { width: 50px; height: 50px; border-radius: 10px; background: rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 19px; }
+  .official-top .org { font-size: 21px; font-weight: 700; letter-spacing: 3px; }
+  .official-top .org small { display: block; font-size: 9.5px; letter-spacing: 2px; opacity: .75; font-weight: 400; margin-top: 2px; }
+  .official-top .topic { margin-left: auto; text-align: right; font-size: 12.5px; line-height: 1.6; opacity: .95; }
+  .official-bottom { height: 58px; flex: 0 0 58px; background: linear-gradient(100deg,#3d2a86,#5b3fb5 60%,#7a5fd0); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; letter-spacing: 8px; }
+
+  .sheet { flex: 1; padding: 30px 40px 0; display: flex; flex-direction: column; }
+
+  /* 标题 */
+  .masthead { display: flex; gap: 40px; align-items: flex-end; padding-bottom: 16px; border-bottom: 2px solid var(--ink); }
+  .masthead .left { flex: 0 0 560px; }
+  .kicker { font-size: 12.5px; letter-spacing: 1.2px; color: var(--accent); font-weight: 700; }
+  h1 { font-size: 92px; line-height: .98; font-weight: 800; letter-spacing: 4px; margin: 12px 0 10px; }
+  .subtitle { font-size: 19px; letter-spacing: .2px; }
+  .masthead .right { flex: 1; padding-bottom: 6px; }
+  .lede { font-size: 16.5px; line-height: 1.95; color: #2b3946; }
+  .lede b { font-weight: 700; }
+
+  /* 规模条 */
+  .metrics { display: flex; border-bottom: 1px solid var(--hair); }
+  .metric { flex: 1; padding: 10px 0 11px 18px; border-left: 1px solid var(--hair); }
+  .metric:first-child { border-left: 0; padding-left: 0; }
+  .metric b { display: block; font-size: 36px; font-weight: 700; letter-spacing: -.5px; line-height: 1; }
+  .metric span { display: block; font-size: 11.5px; color: var(--muted); margin-top: 5px; }
+
+  /* 交错行 */
+  .row { display: flex; gap: 34px; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--hair); }
+  .row.tight { padding: 20px 0; }
+  .txt { flex: 0 0 560px; }
+  .row.flip .txt { order: 2; }
+  .row.flip .pic { order: 1; }
+  .pic { flex: 1; min-width: 0; }
+
+  h2 { font-size: 13px; font-weight: 700; letter-spacing: 1.4px; display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+  h2 em { font-style: normal; font-family: Consolas, monospace; font-size: 11.5px; color: var(--accent); }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--hair); align-self: center; }
+
+  .lead { font-size: 21px; line-height: 1.7; font-weight: 700; letter-spacing: .2px; margin-bottom: 10px; }
+  p.body { font-size: 15.5px; line-height: 1.9; color: #2b3946; margin-bottom: 8px; }
+  p.body b { font-weight: 700; }
+
+  ul.points { list-style: none; margin-top: 2px; }
+  ul.points li { font-size: 15.5px; line-height: 1.85; color: #2b3946; padding-left: 16px; position: relative; margin-bottom: 9px; }
+  ul.points li::before { content: ""; position: absolute; left: 0; top: 12px; width: 5px; height: 5px; background: var(--accent); }
+  ul.points li b { font-weight: 700; }
+
+  figure { margin: 0; }
+  figure img { display: block; width: 100%; border: 1px solid #cfd6dd; }
+  figcaption { font-size: 12px; color: var(--muted); line-height: 1.65; margin-top: 8px; }
+  figcaption b { color: var(--ink); font-weight: 700; }
+
+  /* 判据：四行 */
+  table.spec { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 4px; }
+  table.spec th, table.spec td { text-align: left; padding: 8px 0; border-bottom: 1px solid var(--hair); vertical-align: top; line-height: 1.6; }
+  table.spec th { font-weight: 700; width: 76px; font-size: 13.5px; }
+  table.spec td { color: #33424f; }
+  table.spec td b { color: var(--ink); }
+
+  .result { display: flex; margin-top: 14px; }
+  .result div { flex: 1; border-left: 1px solid var(--hair); padding-left: 12px; }
+  .result div:first-child { border-left: 0; padding-left: 0; }
+  .result b { display: block; font-size: 25px; font-weight: 700; line-height: 1.15; }
+  .result span { display: block; font-size: 11.5px; color: var(--muted); margin-top: 5px; line-height: 1.5; }
+
+  /* 三图一行 */
+  .trio { display: flex; gap: 18px; padding: 24px 0 20px; border-bottom: 1px solid var(--hair); }
+  .trio figure { flex: 1; }
+  .trio img { height: 210px; object-fit: cover; object-position: top center; }
+  .trio figcaption { font-size: 11.5px; }
+
+  /* 收尾 */
+  .closing { display: flex; gap: 34px; padding: 22px 0 0; }
+  .closing .t { flex: 0 0 560px; }
+  .closing .t2 { flex: 1; border-left: 1px solid var(--hair); padding-left: 34px; }
+  .closing p { font-size: 14.5px; line-height: 1.85; color: #2b3946; }
+  .sign { display: flex; align-items: baseline; gap: 14px; margin-top: auto; padding: 10px 0 12px; font-size: 11.5px; color: var(--muted); }
+  .sign .id { font-weight: 800; color: var(--ink); font-size: 12.5px; letter-spacing: .6px; }
+  .sign .r { margin-left: auto; text-align: right; line-height: 1.55; }
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <header class="official-top">
+    <div class="logo">AiC</div>
+    <div class="org">数智者 · 驭未来<small>AIC ALGORITHM COMPETITION</small></div>
+    <div class="topic"><b>2026 第八届全球校园人工智能算法精英大赛</b><br>算法主题赛 · 智慧气象</div>
+  </header>
+
+  <div class="sheet">
+
+    <div class="masthead">
+      <div class="left">
+        <p class="kicker">AIC-2026-41989115 ｜ 全国总决赛</p>
+        <h1>天窗智巡</h1>
+        <p class="subtitle">低空交通协同运行管理系统 · 全国四级航线网的逐班裁决</p>
+      </div>
+      <div class="right">
+        <p class="lede">
+          预报给概率，签派给动作，中间这一段靠经验。本系统把它补成可复核的链：
+          <b>判据 → 处置 → 留痕</b>。同一套判据跑在全国 319 市，也能烧进一颗芯片。
+        </p>
+      </div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><b>319</b><span>纳入城市</span></div>
+      <div class="metric"><b>492</b><span>航线：省内 201 · 接驳 261 · 跨省 30</span></div>
+      <div class="metric"><b>56</b><span>机场</span></div>
+      <div class="metric"><b>0.9488</b><span>低能见模型测试集 AUC</span></div>
+      <div class="metric"><b>5</b><span>每班留证步数</span></div>
+    </div>
+
+    <!-- 一：文左 图右 -->
+    <div class="row">
+      <div class="txt">
+        <h2><em>01</em>问题</h2>
+        <p class="lead">概率没有转成动作，动作没有留下依据。</p>
+        <p class="body">依据散在雷达图、报文与电话里，事后只能复述结论，复算不上过程。</p>
+        <h2 style="margin-top:18px"><em>02</em>方法</h2>
+        <ul class="points">
+          <li><b>判</b>　规则分与模型概率并列，阈值单点定义。</li>
+          <li><b>处</b>　直飞 / 改航 / 延后按同一代价比，取代价最小者。</li>
+          <li><b>记</b>　每班五步证据，逐行标来源，结论可复核。</li>
+        </ul>
+      </div>
+      <div class="pic">
+        <figure>
+          <img src="img/fig1-nation.png" alt="全国态势">
+          <figcaption><b>图 01　全国态势</b>　319 个城市节点与 492 条航线同屏，可下钻到大区、省、市。</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- 二：图左 文右 -->
+    <div class="row flip">
+      <div class="txt">
+        <h2><em>03</em>判据与代价</h2>
+        <table class="spec">
+          <tr><th>能见度</th><td>取两端较差值；&lt; 1500 m 不建议放行</td></tr>
+          <tr><th>回波</th><td>≥ 35 dBZ 关注；≥ 45 dBZ 且无小绕即封禁</td></tr>
+          <tr><th>模型</th><td>28 维、四档；<b>p ≥ 0.60 停飞 · ≥ 0.35 提示</b></td></tr>
+          <tr><th>代价</th><td><b>风险 × 1.0 ＋ 延误 ÷ 60 × 0.6 ＋ 航程 km × 0.02</b></td></tr>
+        </table>
+        <div class="result">
+          <div><b>2640 → 0</b><span>案例重放：暴露归零</span></div>
+          <div><b>2848</b><span>架次被模型改判</span></div>
+          <div><b>8 班</b><span>共 320 分钟，均 40 分钟</span></div>
+        </div>
+      </div>
+      <div class="pic">
+        <figure>
+          <img src="img/fig2-evidence.png" alt="逐班判定">
+          <figcaption><b>图 02　逐班判定</b>　五步证据：班次、实况、回波、裁决、反事实；每行标来源。</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- 三：三图一行 -->
+    <div class="trio">
+      <figure>
+        <img src="img/fig3-weather.png" alt="气象监测">
+        <figcaption><b>图 03　气象监测</b>　回波与逐市实况，帧号与来源写明。</figcaption>
+      </figure>
+      <figure>
+        <img src="img/fig4-corridor.png" alt="走廊剖面">
+        <figcaption><b>图 04　走廊剖面</b>　单条航线的可飞时段，阈值画在图上。</figcaption>
+      </figure>
+      <figure>
+        <img src="img/fig5-ledger.png" alt="调度台账">
+        <figcaption><b>图 05　调度台账</b>　逐班状态与裁决，随作用域切片。</figcaption>
+      </figure>
+    </div>
+
+    <!-- 四：文左 文右（无图，收束） -->
+    <div class="closing">
+      <div class="t">
+        <h2><em>04</em>端侧：判据离开机房</h2>
+        <p>板上只显示概率、判决、依据条号与版本，不显示"建议"；拔线仍在算。支线机场不必建机房，部署单元从一套系统降到一个节点。</p>
+      </div>
+      <div class="t2">
+        <h2><em>05</em>数据与边界</h2>
+        <p>交通为模拟派生（SIM），不对应真实航班；气象取公开源，雷达为公开拼图反查。系统不替代预报与管制，保留人工改判与全部痕迹。</p>
+      </div>
+    </div>
+
+    <div class="sign">
+      <span class="id">AIC-2026-41989115</span>
+      <span>智慧气象 · 全国总决赛</span>
+      <span class="r">数字取自同一帧或同一测试集；案例重放与全国单帧口径不同，不混用。</span>
+    </div>
+  </div>
+
+  <footer class="official-bottom">算法主题赛</footer>
+</div>
+</body>
+</html>

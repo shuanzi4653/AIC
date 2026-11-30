@@ -1,0 +1,41 @@
+request_id: 20261112-2215-report
+entry_type: full_pipeline
+stage_chain: [1, 2, 3]
+current_stage: 4
+created_at: "2026-11-12T22:15:00+08:00"
+updated_at: "2026-11-12T22:48:00+08:00"
+user_query_len: 186
+output_docx_path: "C://Users//12921//Desktop//ALC//docs//国赛半决赛文档类资源提交//提交文件//天窗智巡-作品方案-技术报告.docx"
+output_docx_user_specified: true
+stages:
+  stage_0:
+    status: completed
+    completed_at: "2026-11-12T22:15:00+08:00"
+    decision: "无现有文档 + 创作动词（写技术报告）→ full_pipeline S1→S2→S3"
+  stage_1:
+    status: completed
+    completed_at: "2026-11-12T22:28:00+08:00"
+    output_path: "stage1/final_draft.md"
+    expert_used: general-writer
+    route_tag: general_writing
+    genre: general
+    note: "22308 字，10 张插图，Markdown 门禁通过（无裸 HTML，标题层级合规）"
+  stage_2:
+    status: completed
+    completed_at: "2026-11-12T22:36:00+08:00"
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-天窗智巡技术报告.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    template_used: business-report
+    html_review_attempts: 3
+    note: "gate score 100 / passed true（design_token 100, structural 100, typographic 100）"
+  stage_3:
+    status: completed
+    completed_at: "2026-11-12T22:48:00+08:00"
+    output_path: "C:/Users/12921/Desktop/ALC/docs/国赛半决赛文档类资源提交/提交文件/天窗智巡-作品方案-技术报告.docx"
+    note: "convert_doc.py 生成后经 python-docx 后处理插入 10 张图（HTML 通道不转换 img）；最终 245 段 / 16 表 / 10 图 / 11 节 / 1455 KB"
+    fallback: true
+    fallback_reason: "html-to-doc 转换器不处理 img 标签，图片改由后处理按图号插入（压至 1600px JPEG 控制体积）"
+    verify_note: "verify 报 C-1（7 段表格首列文本比对差异，实际内容已在表格中）与 S-8（分节告警），经人工复检不阻断交付"

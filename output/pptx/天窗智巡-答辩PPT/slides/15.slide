@@ -1,0 +1,74 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>三层架构，2 核 3.7 GB 单机承载全国</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>03 · 系统实现与部署</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>架构</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>采集、计算、呈现三层只在一台机器上跑；发版自检 22 项全过才算上线，不过就回滚。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 194, width: 660, height: 340 }}>
+    <Box style={{ position: 'absolute', left: 0, top: 22, width: 72, height: 24 }}>
+      <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>采集层</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 84, top: 0, width: 186, height: 70, border: '1px solid #C9DAF3', background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 10px' }}>
+      <Text style={{ fontSize: 14, color: '#1A2230', textAlign: 'center', lineHeight: 1.4 }}>METAR / ISD<br />实测报文</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 278, top: 0, width: 186, height: 70, border: '1px solid #C9DAF3', background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 10px' }}>
+      <Text style={{ fontSize: 14, color: '#1A2230', textAlign: 'center', lineHeight: 1.4 }}>open-meteo<br />逐市 319 城</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 472, top: 0, width: 186, height: 70, border: '1px solid #C9DAF3', background: '#F7F9FC', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 10px' }}>
+      <Text style={{ fontSize: 14, color: '#1A2230', textAlign: 'center', lineHeight: 1.4 }}>雷达瓦片<br />按陆地掩膜裁剪</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 0, top: 116, width: 72, height: 24 }}>
+      <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>计算层</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 84, top: 94, width: 282, height: 90, border: '1px solid #1E4FA8', background: '#FFFFFF', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 4, padding: '0 10px' }}>
+      <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>Python 服务</Text>
+      <Text style={{ fontSize: 13, color: '#4A5568', textAlign: 'center', lineHeight: 1.4 }}>判据 · 概率 · 几何 · 期望损失</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 376, top: 94, width: 282, height: 90, border: '1px solid #1E4FA8', background: '#FFFFFF', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 4, padding: '0 10px' }}>
+      <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>Java 服务</Text>
+      <Text style={{ fontSize: 13, color: '#4A5568', textAlign: 'center', lineHeight: 1.4 }}>会话 · 台账 · 导出 · 鉴权</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 0, top: 220, width: 72, height: 24 }}>
+      <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8' }}>呈现层</Text>
+    </Box>
+    {['态势', '走廊', '推演', '台账与口径'].map((t, i) => (
+      <Box key={i} style={{ position: 'absolute', left: 84 + i * 145, top: 198, width: 138, height: 64, border: '1px solid #E5E7EB', background: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#1A2230' }}>{t}</Text>
+      </Box>
+    ))}
+
+    <Box style={{ position: 'absolute', left: 84, top: 286, width: 574, height: 54, background: '#F7F9FC', display: 'flex', alignItems: 'center', padding: '0 16px' }}>
+      <Text style={{ fontSize: 13, color: '#4A5568', lineHeight: 1.45 }}>同机部署：两个 systemd 单元，前端静态资源打包进 jar，无独立网关。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 780, top: 194, width: 440, height: 340, display: 'flex', flexDirection: 'column' }}>
+    {[
+      { t: '运行环境', d: '2 核 3.7 GB，Ubuntu；两个 systemd 单元常驻。' },
+      { t: '数据随版本', d: '全国 6 个数据文件 + 模型文件，与代码同版本发布。' },
+      { t: '发版门禁', d: '构建 → 部署 → 22 项自检 → 冻结；不过即回滚。' },
+      { t: '合规', d: 'ICP 备案与公安备案，页脚常驻，全站共享。' },
+    ].map((r, i) => (
+      <Box key={i} style={{ display: 'flex', flexDirection: 'column', gap: 5, paddingTop: i ? 14 : 0, paddingBottom: 14, borderBottom: i < 3 ? '1px solid #E5E7EB' : 'none' }}>
+        <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#3D7BD9', letterSpacing: 1.4 }}>{r.t}</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5 }}>{r.d}</Text>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 578, width: 1160, height: 52, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>单机不是妥协：<span style={{ fontWeight: 'bold' }}>全国四级下钻热路径 109–486 ms</span>，说明这套算法不需要集群；省下的资源用在复现上。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>15 / 25</Text>
+  </Box>
+</Slide>

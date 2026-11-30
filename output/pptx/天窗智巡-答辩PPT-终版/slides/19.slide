@@ -1,0 +1,76 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>下一步：把观测补上，其余才有意义</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>04 · 边界</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>后续工作</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>四条线，第一条是前提，后三条都等它。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 194, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 210, width: 80 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#3D7BD9' }}>01</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 150, top: 208, width: 300 }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>观测密化</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 470, top: 210, width: 560 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>接入地方自动站与低空监视数据，把 100–300 km 的观测空缺压到 30 km 以内，插值退回兜底手段。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1060, top: 208, width: 160 }}>
+    <Text style={{ fontSize: 15, color: '#1E4FA8' }}>决定其余三项上限</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 312, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 328, width: 80 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#3D7BD9' }}>02</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 150, top: 326, width: 300 }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>标签换实测</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 470, top: 328, width: 560 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>用 METAR 实测重建全国模型的标签，去掉输入与标签同源的问题，让指标变成真正的命中率。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1060, top: 326, width: 160 }}>
+    <Text style={{ fontSize: 15, color: '#1E4FA8' }}>去掉自证</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 430, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 446, width: 80 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#3D7BD9' }}>03</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 150, top: 444, width: 300 }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>空地协同</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 470, top: 446, width: 560 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>把时刻窗接到实时航迹，决策粒度从「这一班」细化到「哪个航段、什么时间过」。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1060, top: 444, width: 160 }}>
+    <Text style={{ fontSize: 15, color: '#1E4FA8' }}>粒度细化</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 548, width: 1160, height: 1, background: '#E5E7EB' }} />
+  <Box style={{ position: 'absolute', left: 60, top: 564, width: 80 }}>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#3D7BD9' }}>04</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 150, top: 562, width: 300 }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>场景迁移</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 470, top: 564, width: 560 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>判据、几何、代价三层已经解耦，换到机场净空、应急救援、无人机物流时只换特征与阈值表。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1060, top: 562, width: 160 }}>
+    <Text style={{ fontSize: 15, color: '#1E4FA8' }}>换表不换骨架</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 656, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>23 / 24</Text>
+  </Box>
+</Slide>

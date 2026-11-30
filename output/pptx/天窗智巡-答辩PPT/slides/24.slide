@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>四条演进线，按依赖排序</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>05 · 边界与展望</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>展望</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>顺序按依赖排，不按重要性排：前一条不通，后一条做了也不算数。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 176, width: 1160, height: 384 }}>
+    {[
+      { n: '01', t: '观测密化', d: '接入地方自动站与低空监视数据，把 100–300 km 的盲带压到 30 km 以内；插值从"主力"退回"兜底"。' },
+      { n: '02', t: '标签换实测', d: '用 METAR / ASOS 重训全国模型，去掉输入与标签的同源；到那时 AUC 与 TS 才等于命中率。' },
+      { n: '03', t: '空地协同', d: '把时刻窗接到实时航迹，从"能不能飞"推进到"几点几分能飞、走哪条"；决策粒度从班次到航段。' },
+      { n: '04', t: '场景迁移', d: '机场净空、应急救援、无人机物流：判据与几何可复用，换的只是特征与阈值表。' },
+    ].map((r, i) => (
+      <Box key={i} style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 96, borderTop: i === 0 ? '1px solid #E5E7EB' : 'none', borderBottom: '1px solid #E5E7EB', padding: '0 8px' }}>
+        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', width: 74 }}>{r.n}</Text>
+        <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230', width: 168 }}>{r.t}</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>{r.d}</Text>
+        </Box>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 580, width: 1160, height: 48, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 17, color: '#1A2230' }}>四条都不需要改架构：<span style={{ fontWeight: 'bold' }}>判据、几何、期望损失三层已解耦</span>，换的是数据与特征。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 1160, height: 20, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>24 / 25</Text>
+  </Box>
+</Slide>

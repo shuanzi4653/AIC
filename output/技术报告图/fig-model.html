@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<style>*{margin:0;padding:0;box-sizing:border-box}body{width:700px;height:372px;background:#fff;font-family:"Microsoft YaHei UI",sans-serif}svg{display:block}</style>
+</head><body>
+<svg width="700" height="372" viewBox="0 0 700 372" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+<path d="M0 1 L5 3 L0 5" stroke="#98A0C8" stroke-width="1.1" fill="none" stroke-linecap="round"/></marker></defs>
+<text x="14" y="22" font-size="15" font-weight="700" fill="#12143A">全国模型 ml-v3：从 28 维输入到四档判决</text>
+<text x="14" y="40" font-size="10.5" fill="#6F74A0">逻辑回归 + 保序回归校准；概率只进入判据，不直接决定动作</text>
+
+<!-- 特征四组 -->
+<rect x="14" y="54" width="196" height="250" rx="6" fill="#F6F8FC" stroke="#D8DDEC"/>
+<text x="26" y="72" font-size="11.5" font-weight="700" fill="#3A5FB0">输入　28 维特征</text>
+<g font-size="10.5">
+<rect x="26" y="80" width="172" height="50" rx="4" fill="#fff" stroke="#C6D0E8"/>
+<text x="34" y="96" font-weight="700" fill="#1B3E8F">当前要素　10 维</text>
+<text x="34" y="112" fill="#5A5F8A">能见度·阵风·风·温湿·气压</text>
+<text x="34" y="126" fill="#8A90B8">云底高·露点差</text>
+
+<rect x="26" y="136" width="172" height="50" rx="4" fill="#fff" stroke="#C6D0E8"/>
+<text x="34" y="152" font-weight="700" fill="#1B3E8F">3—6 h 演变　8 维</text>
+<text x="34" y="168" fill="#5A5F8A">最低能见度·最大阵风</text>
+<text x="34" y="182" fill="#8A90B8">各要素倾向与变化率</text>
+
+<rect x="26" y="192" width="172" height="50" rx="4" fill="#fff" stroke="#C6D0E8"/>
+<text x="34" y="208" font-weight="700" fill="#1B3E8F">时空编码　6 维</text>
+<text x="34" y="224" fill="#5A5F8A">小时正余弦·月份</text>
+<text x="34" y="238" fill="#8A90B8">经度·纬度·海拔</text>
+
+<rect x="26" y="248" width="172" height="46" rx="4" fill="#fff" stroke="#C6D0E8"/>
+<text x="34" y="264" font-weight="700" fill="#1B3E8F">缺测标记　4 维</text>
+<text x="34" y="280" fill="#8A90B8">能见度/阵风/云底/温度</text>
+</g>
+
+<!-- 模型 -->
+<rect x="252" y="96" width="150" height="112" rx="6" fill="#fff" stroke="#CFC6F2"/>
+<text x="266" y="116" font-size="11.5" font-weight="700" fill="#4B32B8">逻辑回归</text>
+<text x="266" y="136" font-size="10.5" fill="#5A5F8A">w·x + b，纯 Python</text>
+<text x="266" y="154" font-size="10.5" fill="#5A5F8A">24 项非零权重</text>
+<text x="266" y="172" font-size="10.5" fill="#5A5F8A">其余 4 项收缩至零</text>
+<text x="266" y="194" font-size="10" fill="#8A90B8">输出原始分 raw</text>
+
+<!-- 校准 -->
+<rect x="252" y="226" width="150" height="94" rx="6" fill="#fff" stroke="#C3D9E8"/>
+<text x="266" y="246" font-size="11.5" font-weight="700" fill="#0B7A97">保序回归校准</text>
+<text x="266" y="266" font-size="10.5" fill="#5A5F8A">92 个节点单调映射</text>
+<text x="266" y="284" font-size="10.5" fill="#5A5F8A">AUC 不变</text>
+<text x="266" y="302" font-size="10.5" fill="#5A5F8A">数值变为频率估计</text>
+
+<!-- 阈值 -->
+<rect x="446" y="96" width="112" height="112" rx="6" fill="#fff" stroke="#E8D0B8"/>
+<text x="458" y="116" font-size="11.5" font-weight="700" fill="#A66A16">双阈值</text>
+<text x="458" y="140" font-size="15" font-weight="700" fill="#C06A0E">0.35</text>
+<text x="458" y="156" font-size="10.5" fill="#5A5F8A">提示</text>
+<text x="458" y="178" font-size="15" font-weight="700" fill="#B03A2E">0.60</text>
+<text x="458" y="194" font-size="10.5" fill="#5A5F8A">暂不放行</text>
+
+<!-- 四档 -->
+<g font-size="10.5">
+<rect x="594" y="86" width="94" height="34" rx="4" fill="#EAF7F0" stroke="#B8D8C4"/>
+<text x="604" y="108" font-weight="700" fill="#1E7A46">RELEASE</text>
+<rect x="594" y="126" width="94" height="34" rx="4" fill="#EEF6FA" stroke="#C3D9E8"/>
+<text x="604" y="148" font-weight="700" fill="#0B7A97">WATCH</text>
+<rect x="594" y="166" width="94" height="34" rx="4" fill="#FDF4E8" stroke="#E8D0B8"/>
+<text x="604" y="188" font-weight="700" fill="#C06A0E">CAUTION</text>
+<rect x="594" y="206" width="94" height="34" rx="4" fill="#FDF0EE" stroke="#E8C4BE"/>
+<text x="604" y="228" font-weight="700" fill="#B03A2E">HOLD</text>
+</g>
+
+<path d="M210 178 L250 152" stroke="#98A0C8" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M327 208 L327 224" stroke="#98A0C8" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M402 152 L444 152" stroke="#98A0C8" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M402 273 L470 273 L470 240" stroke="#98A0C8" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M558 152 L592 152" stroke="#98A0C8" stroke-width="1.2" marker-end="url(#a)"/>
+
+<text x="14" y="330" font-size="10.5" fill="#8A90B8">判据层不使用原始分：先用校准把 0.30 变成「三十分之一的频率」，再与 0.35 / 0.60 两个常量比较（走廊档位层另用 0.15 / 0.25）。</text>
+<text x="14" y="350" font-size="10.5" fill="#8A90B8">特征与标签同取自模式能见度，故 AUC 衡量的是模式场的可预测性，不作命中率解读（见模型卡 provenance）。</text>
+</svg></body></html>

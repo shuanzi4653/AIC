@@ -1,0 +1,101 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 60, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', letterSpacing: 1 }}>从要素值到放行结论，中间有五步</Text>
+    <Text style={{ fontSize: 16, color: '#C9DAF3', letterSpacing: 1 }}>01 · 问题</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 96, width: 1160, height: 54, background: '#E8EFF8', display: 'flex', flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 13, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1.6, width: 110 }}>链路拆解</Text>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>把「今天能不能飞」拆成五步之后，缺口就具体了：第二步、第三步、第四步都没有现成件。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 210, width: 1160, height: 130 }}>
+    <svg width={1160} height={130} viewBox='0 0 1160 130'>
+      <g stroke='#C9DAF3' strokeWidth='1.5' fill='none'>
+        <path d='M214 60 L242 60' /><path d='M442 60 L470 60' /><path d='M670 60 L698 60' /><path d='M898 60 L926 60' />
+      </g>
+      <g fill='#3D7BD9'>
+        <polygon points='242,60 232,55 232,65' /><polygon points='470,60 460,55 460,65' />
+        <polygon points='698,60 688,55 688,65' /><polygon points='926,60 916,55 916,65' />
+      </g>
+      <rect x='14' y='26' width='200' height='68' rx='4' fill='#F7F9FC' stroke='#C9DAF3' />
+      <rect x='242' y='26' width='200' height='68' rx='4' fill='#F7F9FC' stroke='#C9DAF3' />
+      <rect x='470' y='26' width='200' height='68' rx='4' fill='#F7F9FC' stroke='#C9DAF3' />
+      <rect x='698' y='26' width='200' height='68' rx='4' fill='#F7F9FC' stroke='#C9DAF3' />
+      <rect x='926' y='26' width='200' height='68' rx='4' fill='#F7F9FC' stroke='#C9DAF3' />
+      <circle cx='342' cy='20' r='6' fill='#D9534F' />
+      <circle cx='570' cy='20' r='6' fill='#D9534F' />
+      <circle cx='798' cy='20' r='6' fill='#D9534F' />
+    </svg>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 74, top: 246, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1A2230' }}>① 观测同化</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 302, top: 246, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1A2230' }}>② 概率推断</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 530, top: 246, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1A2230' }}>③ 判据合成</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 758, top: 246, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1A2230' }}>④ 绕飞几何</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 986, top: 246, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1A2230' }}>⑤ 班次处置</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 74, top: 282, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>报文与逐时场</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 302, top: 282, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>逐城概率</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 530, top: 282, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>统一阈值</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 758, top: 282, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>回波轮廓</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 986, top: 282, width: 200, display: 'flex', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 13, color: '#8B97A8' }}>改时隙 / 改航 / 停飞</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 366, width: 1160 }}>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>红点为现成服务接不上的位置：概率只到城市、阈值各写各的、回波只是一张图。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 404, width: 1160, height: 1, background: '#E5E7EB' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 424, width: 360 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1 }}>② 为什么接不上</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, top: 450, width: 360 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.7 }}>公开概率是「这座城市下小时会不会低能见度」，而判据要问「这条走廊第 12 公里现在多危险」。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 460, top: 424, width: 360 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1 }}>③ 为什么接不上</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 460, top: 450, width: 360 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.7 }}>能见度、阵风、回波各有各的阈值来源，一处改了下游不知道，结论就不可复算。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 860, top: 424, width: 360 }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 1 }}>④ 为什么接不上</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 860, top: 450, width: 360 }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.7 }}>回波图能看不能用：要算出「绕多远」，得先有边界与它到航路的距离。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 560, width: 1160, height: 62, background: '#F7F9FC', borderLeft: '3px solid #1E4FA8', display: 'flex', alignItems: 'center', padding: '0 20px' }}>
+    <Text style={{ fontSize: 18, color: '#1A2230' }}>本系统做的就是这三段：把概率摊到走廊、把阈值收成一处、把回波算成距离。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 678, width: 700 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>天窗智巡 · 低空交通协同运行管理系统</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 1120, top: 678, width: 100 }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>6 / 24</Text>
+  </Box>
+</Slide>
