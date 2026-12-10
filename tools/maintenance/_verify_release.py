@@ -41,7 +41,9 @@ JAR_DIR = ROOT / 'backend-java' / 'target'
 DIST = ROOT / 'frontend' / 'dist'
 VERSION_FILE = ROOT / 'VERSION'
 SSH_KEY = Path(os.environ.get('ALC_SSH_KEY', str(Path.home() / '.ssh' / 'hongsight.pem')))
-SSH_HOST = os.environ.get('ALC_SSH_HOST', 'ubuntu@62.234.154.34')
+SSH_HOST = os.environ.get('ALC_SSH_HOST', '').strip()
+if not SSH_HOST:
+    raise SystemExit('未设置 ALC_SSH_HOST。用法：export ALC_SSH_HOST=user@部署主机')
 REMOTE_ROOT = '/opt/apps/AIC-tianchuang'
 
 # 沙箱里 http_proxy 指向本机中间层，打 127.0.0.1 会被它拦成 502；

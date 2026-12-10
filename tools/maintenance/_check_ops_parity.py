@@ -27,13 +27,16 @@
 from __future__ import annotations
 
 import hashlib
+import os
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 LOCAL = ROOT / 'bin' / 'verify-remote.sh'
-REMOTE_HOST = 'ubuntu@62.234.154.34'
+REMOTE_HOST = os.environ.get('ALC_SSH_HOST', '').strip()
+if not REMOTE_HOST:
+    raise SystemExit('未设置 ALC_SSH_HOST。用法：export ALC_SSH_HOST=user@部署主机')
 REMOTE_PATH = '/opt/apps/AIC-tianchuang/bin/verify-remote.sh'
 KEY = Path.home() / '.ssh' / 'hongsight.pem'
 

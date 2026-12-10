@@ -156,7 +156,7 @@
 
 | 项 | 值 |
 |---|---|
-| 服务器 | 腾讯云轻量 `shuanzi-server` / `lhins-g86418ju` / **62.234.154.34** / Ubuntu 22.04 / 2C 3.7G |
+| 服务器 | 腾讯云轻量 `shuanzi-server` / `lhins-g86418ju` / **<部署主机>** / Ubuntu 22.04 / 2C 3.7G |
 | 部署目录 | `/opt/apps/AIC-tianchuang/`，总 **660 MB** |
 | 公网入口 | `https://tianchuang.shuanzi.site/` → nginx 443 → 回环 `127.0.0.1:28081` |
 | 后端 | Java `127.0.0.1:28082`（`/api` 前缀）· Python `127.0.0.1:28083`（挂根） |

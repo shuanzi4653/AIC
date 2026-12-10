@@ -45,6 +45,11 @@ set -uo pipefail
 
 R=/opt/apps/AIC-tianchuang
 BASE="${ALC_BASE_URL:-https://tianchuang.shuanzi.site}"
+REMOTE_IP="${ALC_REMOTE_IP:-}"
+if [ -z "$REMOTE_IP" ]; then
+  echo "未设置 ALC_REMOTE_IP（部署主机的公网地址）。G/K 两段需要它。" >&2
+  exit 2
+fi
 TMPD="/tmp/aic-verify.$$"
 mkdir -p "$TMPD"
 trap 'rm -rf "$TMPD" 2>/dev/null || true' EXIT
@@ -117,7 +122,7 @@ chk "内层 /login → 404"    404 "$(code http://127.0.0.1:28081/login)"
 
 echo
 echo "=========== G. 公网入口（$BASE）==========="
-chk "http → 301"            301 "$(code -H 'Host: tianchuang.shuanzi.site' http://62.234.154.34/)"
+chk "http → 301"            301 "$(code -H 'Host: tianchuang.shuanzi.site' http://${REMOTE_IP}/)"
 chk "https / 匿名 → 200"    200 "$(code "$BASE/")"
 L=$(loc "$BASE/")
 [ -z "$L" ] && ok "无 Location（没有可泄漏、也没有可跟随的跳转）" \
@@ -211,7 +216,7 @@ echo
 echo "=========== K. 端口暴露面（28081 必须公网不可达）==========="
 # 判 curl 的**退出码**：7=连接被拒 / 28=超时；0=居然连上了。
 # 不要判 -w 的 http_code 再拼字符串 —— curl 在连不上时本来就打 000（§8.1 记录过这次判据自误）。
-curl -s -o /dev/null --noproxy '*' -m 8 http://62.234.154.34:28081/ 2>/dev/null; RC=$?
+curl -s -o /dev/null --noproxy '*' -m 8 http://${REMOTE_IP}:28081/ 2>/dev/null; RC=$?
 case "$RC" in
   7|28) ok "公网 28081 不可达" "curl rc=$RC";;
   0)    bad "公网 28081 不可达" "拒绝或超时" "rc=0，居然连上了 —— 内网没收干净";;

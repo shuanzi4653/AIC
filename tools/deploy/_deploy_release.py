@@ -48,8 +48,10 @@ ROOT = Path(__file__).resolve().parents[2]
 JAR_DIR = ROOT / 'backend-java' / 'target'
 DIST = ROOT / 'frontend' / 'dist'
 VERSION_FILE = ROOT / 'VERSION'
-KEY = Path.home() / '.ssh' / 'hongsight.pem'
-HOST = 'ubuntu@62.234.154.34'
+KEY = Path(os.environ.get('ALC_SSH_KEY', str(Path.home() / '.ssh' / 'hongsight.pem')))
+HOST = os.environ.get('ALC_SSH_HOST', '').strip()
+if not HOST:
+    raise SystemExit('未设置 ALC_SSH_HOST。用法：export ALC_SSH_HOST=user@部署主机')
 R = '/opt/apps/AIC-tianchuang'
 DIRECT = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 PROXIED = urllib.request.build_opener()

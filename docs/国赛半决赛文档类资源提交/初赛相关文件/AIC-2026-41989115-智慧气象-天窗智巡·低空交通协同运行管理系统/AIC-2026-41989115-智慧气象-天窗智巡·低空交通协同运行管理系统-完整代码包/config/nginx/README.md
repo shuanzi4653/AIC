@@ -31,7 +31,7 @@ map "$request_method $uri" $AIC_tianchuang_llm_key {
 ## 怎么取
 
 ```bash
-ssh <user>@62.234.154.34 'cat /etc/nginx/conf.d/*upstream*.conf' > config/nginx/AIC-tianchuang-upstream.conf
+ssh <user>@<部署主机> 'cat /etc/nginx/conf.d/*upstream*.conf' > config/nginx/AIC-tianchuang-upstream.conf
 ```
 
 （路径以服务器上的实际文件名为准；本仓只约定**落在本目录**。）
